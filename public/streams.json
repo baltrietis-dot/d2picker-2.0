@@ -1,891 +1,909 @@
 {
-  "lastUpdated": "2026-12-05T03:53:55.772Z",
-  "expiresAt": "2026-12-05T04:53:55.772Z",
+  "lastUpdated": "2026-12-05T12:42:00.286Z",
+  "expiresAt": "2026-12-05T13:42:00.286Z",
   "gameId": "29595",
   "gameName": "Dota 2",
   "source": "twitch-helix",
   "streams": [
     {
-      "userLogin": "judah_xx",
-      "userName": "judah_xx",
-      "title": "asd  / РОЗЫГРЫШ В ТГ | !tg !gta !win",
-      "viewerCount": 2041,
+      "userLogin": "ramzes",
+      "userName": "ramzes",
+      "title": "OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\w  @afoninje !tg !win !ggsel",
+      "viewerCount": 11265,
       "language": "ru",
-      "startedAt": "2026-12-04T16:41:28Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_judah_xx-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T11:06:58Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ramzes-{width}x{height}.jpg"
     },
     {
-      "userLogin": "deepins002_70005",
-      "userName": "deepins002_70005",
-      "title": "deepins dipins дипинс диппинс",
-      "viewerCount": 1574,
+      "userLogin": "esl_dota2",
+      "userName": "ESL_DOTA2",
+      "title": "LIVE: OG vs. Aurora Gaming - Dreamleague S30 - Swiss Round",
+      "viewerCount": 9369,
+      "language": "en",
+      "startedAt": "2026-12-05T10:01:46Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dota2_paragon_ru",
+      "userName": "dota2_paragon_ru",
+      "title": "OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel",
+      "viewerCount": 7012,
       "language": "ru",
-      "startedAt": "2026-12-04T20:47:04Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins002_70005-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:16:30Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_paragon_ru-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "koma",
+      "userName": "Koma",
+      "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg",
+      "viewerCount": 3541,
+      "language": "ru",
+      "startedAt": "2026-12-05T07:05:47Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_koma-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "bigdaddy",
+      "userName": "BigDaddy",
+      "title": "Dreamleague - OG v Aurora - w CeEEEB?",
+      "viewerCount": 3449,
+      "language": "en",
+      "startedAt": "2026-12-05T10:06:36Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigdaddy-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "ceb_",
+      "userName": "ceb_",
+      "title": "One pub into OG AURORA / botson vs botori hype",
+      "viewerCount": 2927,
+      "language": "en",
+      "startedAt": "2026-12-05T10:23:29Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ceb_-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "just_ns",
+      "userName": "just_ns",
+      "title": "[БЕЗ ЗАДЕРЖКИ] OG vs Aurora | DreamLeague S30 | bo3 | !winline !ВТБ !мерч !tg",
+      "viewerCount": 2729,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:48:09Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_just_ns-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "esl_dota2ember",
+      "userName": "ESL_Dota2Ember",
+      "title": "LIVE: Team Liquid vs. Legion - Dreamleague S30 - Swiss Round",
+      "viewerCount": 1724,
+      "language": "en",
+      "startedAt": "2026-12-05T10:11:29Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2ember-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "anarabdullaev_27804",
+      "userName": "anarabdullaev_27804",
+      "title": "анар анарабдуллаев анарабдулаев anar anarabdullaev anarabdulaev",
+      "viewerCount": 1593,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:31:15Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_anarabdullaev_27804-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "9pasha",
+      "userName": "9pasha",
+      "title": "[ВШГУФ] OG [1:0] Aurora | DreamLeague S30: Group Stage | BO3 | !winline !youtube",
+      "viewerCount": 1430,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:11:59Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_9pasha-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "seregagibon",
+      "userName": "seregagibon",
+      "title": "Я везде проиграл.",
+      "viewerCount": 1288,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:39:06Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seregagibon-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "esl_dota2storm",
+      "userName": "ESL_Dota2Storm",
+      "title": "LIVE: PlayTime vs. Xtreme Gaming - Dreamleague S30 - Swiss Round",
+      "viewerCount": 1173,
+      "language": "en",
+      "startedAt": "2026-12-05T10:14:47Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2storm-{width}x{height}.jpg"
     },
     {
       "userLogin": "iseedeadp3ople",
       "userName": "iseedeadp3ople",
       "title": "෴ ҉҉ ҉҉෴ 888 ෴ ҉҉ ҉҉෴ !tg !pari !100",
-      "viewerCount": 1503,
+      "viewerCount": 1072,
       "language": "ru",
       "startedAt": "2026-12-05T00:36:47Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iseedeadp3ople-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dubudota",
-      "userName": "dubudota",
-      "title": "AA guide drops today 3pm PST | !coaching",
-      "viewerCount": 1011,
-      "language": "en",
-      "startedAt": "2026-12-04T17:12:35Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dubudota-{width}x{height}.jpg"
+      "userLogin": "dreadztv",
+      "userName": "DreadzTV",
+      "title": "Мужик Стримит Доту 2",
+      "viewerCount": 1025,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:30:21Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dreadztv-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dnmdota",
-      "userName": "dnmdota",
-      "title": "NO FREE ARCANAS JUST ROAD TO WORLDS FIRST 8K MMR",
-      "viewerCount": 883,
-      "language": "en",
-      "startedAt": "2026-12-05T02:07:46Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dnmdota-{width}x{height}.jpg"
+      "userLogin": "versuta",
+      "userName": "VeRsuta",
+      "title": "Я И ЕСТЬ ИБА ПАТЧА !pin",
+      "viewerCount": 1018,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:33:27Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_versuta-{width}x{height}.jpg"
     },
     {
-      "userLogin": "seucreysonreborn",
-      "userName": "seucreysonreborn",
-      "title": "9,5k ATUAL CAMPEÃO BRASILEIRO - VAMU RI - 322 Q.I. 1300 TESTOTERONE !site !social !bmbr !flow !pix !scorpion",
-      "viewerCount": 824,
+      "userLogin": "dota2_paragon_ru2",
+      "userName": "dota2_paragon_ru2",
+      "title": "Team Yandex [0:0] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks",
+      "viewerCount": 1012,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:33:25Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_paragon_ru2-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "c_a_k_e",
+      "userName": "C_a_k_e",
+      "title": "Carnaval + OG 1:0 DK DreamLeague ДО ПОЕ 6 дней. !fonbet isirus !dodo",
+      "viewerCount": 1005,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:44:53Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_c_a_k_e-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "mariachi",
+      "userName": "Mariachi",
+      "title": "IMMORTAL DRAFT ⚡9000 MMR ⚡ RANK 500 ⚡ЛУЧШИЙ SHAKER // SAND KING ПЛАНЕТЫ ЗЕМЛЯ ⚡ИДУ В ТОП 100 !tg !видео !coach",
+      "viewerCount": 994,
+      "language": "ru",
+      "startedAt": "2026-12-05T03:42:55Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mariachi-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dota2_paragon_ru3",
+      "userName": "dota2_paragon_ru3",
+      "title": "PlayTime [0:1] Xtreme Gaming  | DreamLeague S30: Group Stage | BO3 | @Autodestruction & @pivovar_cast",
+      "viewerCount": 937,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:33:26Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_paragon_ru3-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "overpow",
+      "userName": "Overpow",
+      "title": "ツ dzień dobry, kocyk i herbatka obowiązkowo !Malina !Betclic !Eneba !Holy !Pirateswap !g4 #reklama",
+      "viewerCount": 840,
+      "language": "pl",
+      "startedAt": "2026-12-05T08:56:28Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_overpow-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "esl_dota2earth",
+      "userName": "ESL_Dota2Earth",
+      "title": "LIVE: RISE vs. Huligani - Dreamleague S30 - Swiss Round",
+      "viewerCount": 838,
+      "language": "en",
+      "startedAt": "2026-12-05T10:21:13Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2earth-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "alohadancetv",
+      "userName": "ALOHADANCETV",
+      "title": "хай птс паблики. Бог уважает меня, когда я тружусь. Но любит меня, когда я пою !bc !tg",
+      "viewerCount": 747,
+      "language": "ru",
+      "startedAt": "2026-12-05T09:41:34Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alohadancetv-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "awfdota",
+      "userName": "awfdota",
+      "title": "ИМБУЛИЧКА ПАТЧА +ГРИНДММРОВ +САМЫЙ ДОБРЫЙ СТРИМ! ДАУН ДНЯ  newbie_gln | 🏆 АНДЕГРАУНД ВЕЛИКАН 👑 | !bc !tg !ds",
+      "viewerCount": 741,
+      "language": "ru",
+      "startedAt": "2026-12-05T09:39:53Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_awfdota-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dota2_maincast",
+      "userName": "dota2_maincast",
+      "title": "[UA] Liquid vs legion (1-0) BO3 | DreamLeague Season 30 | by @bafik & @totustop",
+      "viewerCount": 698,
+      "language": "uk",
+      "startedAt": "2026-12-05T10:44:10Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_maincast-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "lesn4ok",
+      "userName": "lesn4ok",
+      "title": "🌲КАЛИБРУЕМ АККАУНТ В ЛЕСУ!🌲ПАТЧ 7.42а🌲БЫЛО 3549🌲W/L 5/4🌲",
+      "viewerCount": 685,
+      "language": "ru",
+      "startedAt": "2026-12-05T07:00:39Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lesn4ok-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "etoseregga",
+      "userName": "etosereGGa",
+      "title": "DREAMLEAGUE S30 | Aurora vs OG | next -> Team Spirit vs LGD | !тг !ставка",
+      "viewerCount": 666,
+      "language": "ru",
+      "startedAt": "2026-12-05T12:12:31Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etoseregga-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "goodoq",
+      "userName": "goodoq",
+      "title": "Dreamleague !tg !fonbet",
+      "viewerCount": 557,
+      "language": "ru",
+      "startedAt": "2026-12-05T07:44:44Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_goodoq-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "limitlessqt",
+      "userName": "limitlessqt",
+      "title": "OG [1:0] Team Aurora | DreamLeague Group stage | !winline | @imbach4 | !tg | СБОРКИ -> https://t.me/limitlessqt",
+      "viewerCount": 509,
+      "language": "ru",
+      "startedAt": "2026-12-05T04:28:14Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_limitlessqt-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dota2_paragon_ru4",
+      "userName": "dota2_paragon_ru4",
+      "title": "RISE [0:1] Huligani | DreamLeague S30: Group Stage | BO3 | @artem1daaa & @Starboycast",
+      "viewerCount": 483,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:33:24Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_paragon_ru4-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "egxrdemxn",
+      "userName": "egxrdemxn",
+      "title": "доигрались. 𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻  выбирает Beastmaster .#на_гриндухе !tg",
+      "viewerCount": 478,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:32:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egxrdemxn-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "wxcdota",
+      "userName": "WXCDota",
+      "title": "[FIL] OG Esports vs Aurora Gaming (BO3) | DreamLeague S30 Group Stage",
+      "viewerCount": 462,
+      "language": "tl",
+      "startedAt": "2026-12-05T10:52:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wxcdota-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "professoriat",
+      "userName": "professoriat",
+      "title": "В 57 ЛЕТ С 0 ДО ТИТАНА ЧЕЛЛЕНДЖ !впн !донат",
+      "viewerCount": 446,
+      "language": "ru",
+      "startedAt": "2026-12-05T08:52:17Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_professoriat-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "godota2bets",
+      "userName": "godota2bets",
+      "title": "+   OG vs Aurora.   DL S30, Старт 100к,  текущий 420к  !стата   !TG @godota2bets",
+      "viewerCount": 445,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:42:45Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_godota2bets-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "ns_art",
+      "userName": "NS_ART",
+      "title": "OG x Aurora Gaming - (sem delay) DreamLeague S30, Fase de Grupos 🏆 - !PIX !EXITLAG !MASTER !PAGODAO",
+      "viewerCount": 433,
       "language": "pt",
-      "startedAt": "2026-12-04T21:38:30Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seucreysonreborn-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:52:31Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ns_art-{width}x{height}.jpg"
     },
     {
-      "userLogin": "fandercs",
-      "userName": "fANDERCS",
-      "title": "💀 PUBS on CARRY / 4200MMR | !delay !vodka !tg",
-      "viewerCount": 593,
+      "userLogin": "byconstantin3",
+      "userName": "byconstantin3",
+      "title": "5000->8000 | !tg",
+      "viewerCount": 433,
       "language": "ru",
-      "startedAt": "2026-12-04T22:34:17Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fandercs-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T11:28:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_byconstantin3-{width}x{height}.jpg"
     },
     {
-      "userLogin": "mrxsmurf",
-      "userName": "mrxsmurf",
-      "title": "✅ TOP 1 TINKER 13000 ИГР ROAD TOP 100 !ЮТУБ✅ РОЗЫГРЫШ !TG !ДОНАТ !ЮТУБ",
-      "viewerCount": 447,
+      "userLogin": "sqreenbets",
+      "userName": "sQreenbets",
+      "title": "Выживание на DREAMLEAGUE все игры OG - Aurora, Liquid - LEGION, Rise - HULIGANI, Playtime - Xtreme,  аналитика и ставки !tg !fon !650",
+      "viewerCount": 415,
       "language": "ru",
-      "startedAt": "2026-12-04T19:28:21Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mrxsmurf-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:42:09Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sqreenbets-{width}x{height}.jpg"
     },
     {
-      "userLogin": "4ivan",
-      "userName": "4ivan",
-      "title": "ПЯТНИЦА РАЗВРАТНИЦА. КарнаВаЛчик, ночные пабы(мертвяк нереальный) поз 1, тыща на месте, войс есть ммров нет. ЙОУ ТЫ НЕОБУЧАЕМ",
-      "viewerCount": 425,
+      "userLogin": "welskiy",
+      "userName": "welskiy",
+      "title": "ПРОБИВАЕМ ПОТОЛОК 7К ММРОВ НА СИГНЕ",
+      "viewerCount": 378,
       "language": "ru",
-      "startedAt": "2026-12-04T19:10:56Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_4ivan-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T08:42:57Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_welskiy-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dragneel_fh",
-      "userName": "Dragneel_FH",
-      "title": "3 победы в ряд = отдаю аркану чату TOP 400 road to TOP 100",
-      "viewerCount": 238,
+      "userLogin": "follow4ce",
+      "userName": "follow4ce",
+      "title": "Аналитика DreamLeague S30 🤡 | СТАВКИ !TG | ПОЯВИЛАСЬ ПРИВАТНАЯ ГРУППА 🤡 🤡 🤡",
+      "viewerCount": 334,
       "language": "ru",
-      "startedAt": "2026-12-05T03:20:10Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dragneel_fh-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:44:59Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_follow4ce-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dreeziinhoo",
-      "userName": "dreeziinhoo",
-      "title": "7100 MMR | !Desafio !VendoSETS !SUBFree  !Redes !PAGODAO",
-      "viewerCount": 192,
-      "language": "pt",
-      "startedAt": "2026-12-04T23:59:08Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dreeziinhoo-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "toyamakoichi",
-      "userName": "toyamakoichi",
-      "title": "девочка кери 15 лет 7к авг игры. самый народный стример. СТРИМ ПЕРЕД ШКОЛОЙ! УРОКИ ГОВНОНОООО",
-      "viewerCount": 174,
+      "userLogin": "bzzisperfect",
+      "userName": "BzzIsPerfect",
+      "title": "Анализируем Dreamleague | Марафон с 300$ до 10к$ | ЗАШЁЛ КФ 1248 !TG",
+      "viewerCount": 280,
       "language": "ru",
-      "startedAt": "2026-12-05T02:55:02Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_toyamakoichi-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T11:01:42Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bzzisperfect-{width}x{height}.jpg"
     },
     {
-      "userLogin": "neuro",
-      "userName": "Neuro",
-      "title": "🦇Analyzing Every Loss🦇",
-      "viewerCount": 148,
-      "language": "en",
-      "startedAt": "2026-12-04T23:42:11Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_neuro-{width}x{height}.jpg"
+      "userLogin": "qakasha",
+      "userName": "qAkasha",
+      "title": "DED mid 1x1 ласт стрим в этой хате !bc !tg",
+      "viewerCount": 279,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:37:25Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qakasha-{width}x{height}.jpg"
     },
     {
-      "userLogin": "grape",
-      "userName": "Grape",
-      "title": "[DOTA2] Midway of Madness!!!",
-      "viewerCount": 145,
-      "language": "en",
-      "startedAt": "2026-12-05T01:00:46Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grape-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "lkdotero",
-      "userName": "lkdotero",
-      "title": "PLAY EXTRA DE SEXTOU E DALHE NESSE EVENTO   !pix !comandos !pagodao",
-      "viewerCount": 142,
-      "language": "pt",
-      "startedAt": "2026-12-05T01:29:16Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lkdotero-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "gelatita",
-      "userName": "gelatita",
-      "title": "dotitas y más tarde gta :) MAÑANA TORNEO 12HS ARG / 10HS PERÚ !video !redes",
-      "viewerCount": 135,
+      "userLogin": "americaesportsdota2",
+      "userName": "AmericaEsportsDota2",
+      "title": "PLAYTIME vs XTREME | DreamLeague S30: Group Stage",
+      "viewerCount": 262,
       "language": "es",
-      "startedAt": "2026-12-05T01:24:11Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gelatita-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:59:24Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_americaesportsdota2-{width}x{height}.jpg"
     },
     {
-      "userLogin": "kalazard",
-      "userName": "Kalazard",
-      "title": "A maior resenha mundo no seu Sextouzard. !pix !calibração",
-      "viewerCount": 106,
-      "language": "pt",
-      "startedAt": "2026-12-04T21:29:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kalazard-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "cliptadnb",
-      "userName": "CLIPTAdnb",
-      "title": "🔥DOLGIY🔥RATTEN RUN | Rating🔥 !yt",
-      "viewerCount": 97,
+      "userLogin": "rizhiywisper",
+      "userName": "rizhiywisper",
+      "title": "🎉ТОП 1 БРУДА ИГРАЕТ С КУЗЕНАМИ🎉 @kaicenat @loloshka🏆 9000 MMR🏆 ЛЕГЕНДА 🏆 !tg !sc !кепка",
+      "viewerCount": 241,
       "language": "ru",
-      "startedAt": "2026-12-04T08:09:10Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cliptadnb-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T12:11:17Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rizhiywisper-{width}x{height}.jpg"
     },
     {
-      "userLogin": "mouradota",
-      "userName": "MoUraDota",
-      "title": "ZERANDO O EVENTO DARK CARNIVAL live sem AD  Ranked Main Account Imortal dota . ❗PAGODÃO❗GUTTYTECH❗FALLEN ❗PIX ❗livepix",
-      "viewerCount": 96,
-      "language": "pt",
-      "startedAt": "2026-12-04T14:39:46Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mouradota-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "rusty",
-      "userName": "RUSTY",
-      "title": "спокойной ночи !tg",
-      "viewerCount": 92,
+      "userLogin": "sanekingg",
+      "userName": "sanekingg",
+      "title": "7k mmr pro100dotka !тг !плейлист",
+      "viewerCount": 233,
       "language": "ru",
-      "startedAt": "2026-12-04T22:53:28Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rusty-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T11:02:05Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanekingg-{width}x{height}.jpg"
     },
     {
-      "userLogin": "kingpotato_23",
-      "userName": "KingPotato_23",
-      "title": "(8k) Well-Endowed Playmaking",
-      "viewerCount": 89,
+      "userLogin": "anokhze",
+      "userName": "anokhze",
+      "title": "учимся играть в новую доту / патч 7.42 / ранг бомжество !tg",
+      "viewerCount": 230,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:31:01Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_anokhze-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "eccobladee2k",
+      "userName": "eccobladee2k",
+      "title": "8000 | NEW MORPH BUILD | daxak 👈 отец",
+      "viewerCount": 230,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:40:41Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eccobladee2k-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "nkt_01",
+      "userName": "NkT_01",
+      "title": "🔴6000-8000 Pos 2 gameplay / Лысый,сходи пописай, ты болеешь?Почему лысый? + Добавил заказ шмоток! !Playerok",
+      "viewerCount": 204,
+      "language": "ru",
+      "startedAt": "2026-12-05T08:07:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nkt_01-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "5misha",
+      "userName": "5Misha",
+      "title": "[NO DELAY] OG [0:0] Aurora - DreamLeague Season 30 - Пасека-Каст",
+      "viewerCount": 201,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:54:42Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_5misha-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "mallet_13",
+      "userName": "mallet_13",
+      "title": "Король SuppDiffа)🔥🆘",
+      "viewerCount": 182,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:09:36Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mallet_13-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "xibbe",
+      "userName": "Xibbe",
+      "title": "what the schedule",
+      "viewerCount": 168,
       "language": "en",
-      "startedAt": "2026-12-04T23:10:25Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kingpotato_23-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T09:14:31Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xibbe-{width}x{height}.jpg"
     },
     {
-      "userLogin": "esl_dota2",
-      "userName": "ESL_DOTA2",
-      "title": "HIGHLIGHTS: TEAM RESILIENCE vs CYBERHERO - DreamLeague S30",
+      "userLogin": "ckootuha228",
+      "userName": "CkooTuHa228",
+      "title": "8К ММР МОНСТР ✔️ ТОП 2 МИПО МИРА ✔️  !ШРИФТ !РОСПИСЬ",
+      "viewerCount": 162,
+      "language": "ru",
+      "startedAt": "2026-12-05T06:31:43Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ckootuha228-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "mipo_mapo_meepo",
+      "userName": "mipo_mapo_meepo",
+      "title": "Я БУДУ НА ВЕРШИНЕ! БУДУЩАЯ ЗВЕЗДА ДОТЫ! (•`_´•)",
+      "viewerCount": 154,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:17:57Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mipo_mapo_meepo-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "sysman_",
+      "userName": "sysman_",
+      "title": "PlayTime vs Xtreme Gaming | DreamLeague Season 30 | !tg | !тг | !бк",
+      "viewerCount": 141,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:38:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sysman_-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "neogranichen",
+      "userName": "neogranichen",
+      "title": "мопсотряска [0:0] нагиевчмо | hope cup",
+      "viewerCount": 139,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:42:17Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_neogranichen-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "cispapa",
+      "userName": "CISpapa",
+      "title": "OG vs Aurora Gaming | DreamLeague Season 30 | !фри | !free | !тг",
+      "viewerCount": 134,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:39:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cispapa-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dota2_maincast2",
+      "userName": "dota2_maincast2",
+      "title": "[UA] OG vs aurora (1-0) BO3 | DreamLeague S30: Group Stage | by @f3nrirtv & @tony_esports",
+      "viewerCount": 131,
+      "language": "uk",
+      "startedAt": "2026-12-05T10:54:41Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_maincast2-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "neret17",
+      "userName": "neret17",
+      "title": "Team Liquid vs Legion | DreamLeague Season 30 | @neret17",
+      "viewerCount": 119,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:49:47Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_neret17-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "betbist",
+      "userName": "betbist",
+      "title": "RISE vs Huligani | DreamLeague Season 30 | by @betbist",
+      "viewerCount": 118,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:46:46Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_betbist-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "reira",
+      "userName": "reira",
+      "title": "ЛЕГЕНДА ВЕРНУЛАСЬ WW киноаук в 8 !аук",
+      "viewerCount": 100,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:14:33Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_reira-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "jumperrrtv",
+      "userName": "JuMpERRRtv",
+      "title": "Комментируем турнир QUAZARGG  / каждый день стримов продолжаем 37день (задержка 4++ мин)",
+      "viewerCount": 100,
+      "language": "ru",
+      "startedAt": "2026-12-05T07:29:20Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jumperrrtv-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "perolya",
+      "userName": "perolya",
+      "title": "ГО ПАТИ, поиграем вместе, тут уютно! Добрая дота, играем все режимы + балуемся в ивенте! (´• ω •`)~ !хочу !tg !бусти !ds",
+      "viewerCount": 100,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:11:52Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perolya-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "a1taoda",
+      "userName": "A1taOda",
+      "title": "Шукаєм найкращі білди для наступних рівнів..Нарешті Valve випустили щось норм🙏🙏  !tg🧀 В мене вийшов новий альбом треків ♩ ♪ ♫ !music",
+      "viewerCount": 93,
+      "language": "uk",
+      "startedAt": "2026-12-05T09:49:33Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a1taoda-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "avidet",
+      "userName": "AVIDET",
+      "title": "ДОТКА",
+      "viewerCount": 89,
+      "language": "ru",
+      "startedAt": "2026-12-05T08:21:36Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_avidet-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "minhee929",
+      "userName": "minhee929",
+      "title": "Climb Mode ON♥Taking Back My MMR♥Chinese & English with subtitles♥ Support 5800mmr ♥Female♥",
       "viewerCount": 86,
       "language": "en",
-      "startedAt": "2026-12-04T21:55:13Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T06:53:18Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minhee929-{width}x{height}.jpg"
     },
     {
-      "userLogin": "bountytanya",
-      "userName": "BountyTanya",
-      "title": "чилл стрим",
+      "userLogin": "v12lilian",
+      "userName": "V12LILIAN",
+      "title": "Балаган Безумия Играю на 5 поз ранг рыцарь",
+      "viewerCount": 84,
+      "language": "ru",
+      "startedAt": "2026-12-05T08:26:33Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_v12lilian-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "seveend",
+      "userName": "Seveend",
+      "title": "СУПЕРЧЕЛЛЕНДЖ, НЕТ НИ У ОДНОГО СТРИМЕРА😅 С ТИТАНА ДО НУЛЯ ЗА МЕСЯЦ | ХАЙП ✅ | !тг !команды ✅",
+      "viewerCount": 83,
+      "language": "ru",
+      "startedAt": "2026-12-05T09:22:59Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seveend-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "weron8",
+      "userName": "Weron8",
+      "title": "Путь к топ1 Ancient Arena  !tg",
       "viewerCount": 80,
       "language": "ru",
-      "startedAt": "2026-12-04T20:39:04Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bountytanya-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:33:21Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_weron8-{width}x{height}.jpg"
     },
     {
-      "userLogin": "lebowskidota",
-      "userName": "lebowskidota",
-      "title": "🌑BOOST🌑99.99% WR🌑RU/KZ/EU/UA/RB🌑LEBOWSKI🌑 IQ--> 666+ 🌑 ex top 400 eu | 🌑 ! судимости !буст !пк !тгк !донат !плейлист !настройки 🌑 |",
+      "userLogin": "prettysunraze",
+      "userName": "prettysunraze",
+      "title": "ratten run / custom hero chaos",
       "viewerCount": 79,
       "language": "ru",
-      "startedAt": "2026-12-04T18:58:39Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lebowskidota-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T08:01:20Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_prettysunraze-{width}x{height}.jpg"
     },
     {
-      "userLogin": "terokvll",
-      "userName": "TerokVLL",
-      "title": "Играем новую карту, проверяем патч! , Игры со зрителями!",
-      "viewerCount": 75,
+      "userLogin": "cyberwa1fu",
+      "userName": "cyberwa1fu",
+      "title": "КРАДУ БРЕЙНРОТОВ В ДОТЕ !перчи !tg",
+      "viewerCount": 78,
       "language": "ru",
-      "startedAt": "2026-12-04T22:25:33Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_terokvll-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T08:03:16Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cyberwa1fu-{width}x{height}.jpg"
     },
     {
-      "userLogin": "jahreher",
-      "userName": "JahreHer",
-      "title": "mind. Legende sonst Glatze - DOTA Jahresendrally Ancient werden MMR 2287/3080/3850",
+      "userLogin": "sweet_volban",
+      "userName": "sweet_volban",
+      "title": "гриндим птс 1 WIN 1 LOSE",
       "viewerCount": 72,
-      "language": "de",
-      "startedAt": "2026-12-04T17:54:31Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jahreher-{width}x{height}.jpg"
+      "language": "ru",
+      "startedAt": "2026-12-05T10:18:07Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sweet_volban-{width}x{height}.jpg"
     },
     {
-      "userLogin": "allishasss",
-      "userName": "ALLISHASSS",
-      "title": "маленькая цундерочка заболела((( ДЕНЬ РОЖДЕНИЯ ЧЕРЕЗ 26 ДНЕЕЙ >< сабака шихитео",
+      "userLogin": "invokerk1d",
+      "userName": "invokerk1d",
+      "title": "TOP 5 INVOKER (наверное) 6200 -> 7000 (день 13/23) WIN -> +666$ | LOSE -> Косплей на шрека(",
+      "viewerCount": 70,
+      "language": "ru",
+      "startedAt": "2026-12-05T09:07:12Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_invokerk1d-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "rinlar",
+      "userName": "Rinlar",
+      "title": "1000 > 100 > 1 = life Поднятие ммр в одиночку!",
+      "viewerCount": 68,
+      "language": "ru",
+      "startedAt": "2026-12-05T07:33:38Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinlar-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "cyberclasher",
+      "userName": "Cyberclasher",
+      "title": "[LIVE] 🏆DreamLeague SS30 ⚔️OG vs Aurora ⚔️Nemesis vs TideB ⚔️PARI vs 1W",
+      "viewerCount": 64,
+      "language": "th",
+      "startedAt": "2026-12-05T11:08:19Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cyberclasher-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "tricksterdota1",
+      "userName": "tricksterdota1",
+      "title": "Top 1 Phantom Lancer Opendota | 5000 ммр Буст / Пати - 150₽ (победа) | Разбор реплея - 500₽ !tg",
+      "viewerCount": 63,
+      "language": "ru",
+      "startedAt": "2026-12-05T09:47:21Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tricksterdota1-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "rusya_dusyaa",
+      "userName": "Rusya_dusyaa",
+      "title": "🔥Бесплатная перекалибровка для всех до нг - инфа в тг -  !tg Стата 10-1.",
+      "viewerCount": 63,
+      "language": "ru",
+      "startedAt": "2026-12-05T07:00:21Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rusya_dusyaa-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "seventyfly_com",
+      "userName": "SEVENTYFLY_com",
+      "title": "Live Predictions • +103.57 flats (+$10,357) Profit • seventyfly.com",
+      "viewerCount": 63,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:07:06Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seventyfly_com-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "misakisempaii",
+      "userName": "misakisempaii",
+      "title": "ПАТИ-ДЕНЬ СО ЗРИТЕЛЯМИ 💕 !пати в чат 👈🏼 5 ПОЗ НЯШКА ⭐️ !тг !пати !донат",
       "viewerCount": 59,
       "language": "ru",
-      "startedAt": "2026-12-05T01:11:15Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_allishasss-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T11:15:12Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_misakisempaii-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dotasamka",
-      "userName": "DOTASAMKA",
-      "title": "керри , 1400 ммр",
-      "viewerCount": 56,
+      "userLogin": "maddogsleague",
+      "userName": "maddogsleague",
+      "title": "🔴 Dota2: Mad Dogs League | Stormriders vs Azure Dragons  (1:0)",
+      "viewerCount": 58,
+      "language": "en",
+      "startedAt": "2026-12-05T05:21:58Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maddogsleague-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "top1x7",
+      "userName": "top1x7",
+      "title": "{Drops}🟢 Каранавал🟢  !тг !экг !youtube",
+      "viewerCount": 57,
       "language": "ru",
-      "startedAt": "2026-12-04T23:42:19Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dotasamka-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T07:09:05Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_top1x7-{width}x{height}.jpg"
     },
     {
-      "userLogin": "rizeberry",
-      "userName": "RizeBerry",
-      "title": "нижний твич. 8300 эмэмэр / обучающий стрим",
+      "userLogin": "mistercop",
+      "userName": "mistercop",
+      "title": "!билды Копаемся в помойке в поисках антиквариата ✅С рейджем ✅️ матом ✅️ И гадостями ✅️ !tg !приватка !хх1",
+      "viewerCount": 55,
+      "language": "ru",
+      "startedAt": "2026-12-05T12:34:08Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mistercop-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "murmuwer",
+      "userName": "murmuwer",
+      "title": "грязнулька и вонючка",
       "viewerCount": 54,
       "language": "ru",
-      "startedAt": "2026-12-05T00:46:32Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rizeberry-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T12:11:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_murmuwer-{width}x{height}.jpg"
     },
     {
-      "userLogin": "hardkorra",
-      "userName": "hardkorra",
-      "title": "[haun†]1000R coach / 500 replay / 333 any hero/ 200R party t.me/hardkorra pm for any offers. !youtube !dotaAS",
-      "viewerCount": 48,
-      "language": "ru",
-      "startedAt": "2026-12-04T18:18:31Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hardkorra-{width}x{height}.jpg"
+      "userLogin": "professor__tv",
+      "userName": "ProFessoR__TV",
+      "title": "UA/EN Залітай і грай з нами! Та клич свого стрімака! https://playraidcast.com/",
+      "viewerCount": 52,
+      "language": "uk",
+      "startedAt": "2026-12-05T09:18:16Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_professor__tv-{width}x{height}.jpg"
     },
     {
-      "userLogin": "cunee_neboo",
-      "userName": "cunee_neboo",
-      "title": "керри альтушка 6k !Плейлист !playlist !mmr !rank !dotabuff !tg !only !liga",
+      "userLogin": "senkaku",
+      "userName": "SENKAKU",
+      "title": "Это весёлые колёса 3",
+      "viewerCount": 52,
+      "language": "ru",
+      "startedAt": "2026-12-05T09:35:46Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senkaku-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "pravsha21",
+      "userName": "pravsha21",
+      "title": "🏆Челлендж с 2к до 7к птс ЗА 50 ДНЕЙ🏆Ищем серьезку 💜Самый добрый стример💜Day 14",
       "viewerCount": 48,
       "language": "ru",
-      "startedAt": "2026-12-05T02:33:27Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cunee_neboo-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:31:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pravsha21-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "pro_cast2",
+      "userName": "pro_cast2",
+      "title": "[1440р]PlayTime vs. Xtreme Gaming 0-1 bo3 DreamLeague Season 30: Group Stage/ !f в чат",
+      "viewerCount": 46,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:52:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pro_cast2-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "23dotatv",
+      "userName": "23DOTATV",
+      "title": "TRỰC TIẾP: DREAM LEAGUE S30 | 18:00 OG vs Aurora (Swiss Vòng 4) 21:30 Spirit vs LGD (Swiss Vòng 4) 01:00 Pari vs 1W (Swiss Vòng 4)",
+      "viewerCount": 45,
+      "language": "vi",
+      "startedAt": "2026-12-05T10:35:02Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_23dotatv-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "tirakasu",
+      "userName": "tirakasu",
+      "title": "test stream highkey w/@fuchsiafoxvt",
+      "viewerCount": 42,
+      "language": "en",
+      "startedAt": "2026-12-05T12:03:26Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tirakasu-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "magnat_donatovich",
+      "userName": "MAGNAT_DONATOVICH",
+      "title": "🔥ТИХОНЕочко🔥 !tg !donate !mmr",
+      "viewerCount": 42,
+      "language": "ru",
+      "startedAt": "2026-12-05T10:41:58Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_magnat_donatovich-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "alowxc",
+      "userName": "aLoWXC",
+      "title": "[FIL] HULIGANI vs RISE (BO3) | DreamLeague S30 Group Stage",
+      "viewerCount": 41,
+      "language": "en",
+      "startedAt": "2026-12-05T10:42:13Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alowxc-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "kakarotodota",
+      "userName": "KakarotoDota",
+      "title": "Bom dia <3 🛑Ao vivo  🛑 Rankeds Europa Road 8k! Melhor coach HC SA!  !pix !coach",
+      "viewerCount": 40,
+      "language": "pt",
+      "startedAt": "2026-12-05T12:26:36Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kakarotodota-{width}x{height}.jpg"
     },
     {
       "userLogin": "blastdota",
       "userName": "BLASTDota",
       "title": "HIGHLIGHTS RERUN: BLAST Slam IX",
-      "viewerCount": 47,
+      "viewerCount": 39,
       "language": "en",
       "startedAt": "2026-12-04T11:48:01Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_blastdota-{width}x{height}.jpg"
     },
     {
-      "userLogin": "rdodota",
-      "userName": "rdodota",
-      "title": "JOGANDO LIGA !dotaflix",
-      "viewerCount": 45,
-      "language": "pt",
-      "startedAt": "2026-12-04T23:37:58Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rdodota-{width}x{height}.jpg"
+      "userLogin": "heatisb4ck",
+      "userName": "HEATISB4CK",
+      "title": "ТИНКЕР ГОЛОВНОГО МОЗГА|15000+ ИГР НА ТИНКЕРЕ",
+      "viewerCount": 39,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:31:02Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_heatisb4ck-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dota2_maincast",
-      "userName": "dota2_maincast",
-      "title": "[UA] RERUN: DreamLeague Season 30",
-      "viewerCount": 41,
-      "language": "uk",
-      "startedAt": "2026-12-04T21:55:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_maincast-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "yawar_",
-      "userName": "YawaR_",
-      "title": "Malrine dota iq 250",
-      "viewerCount": 41,
+      "userLogin": "foo_lishh",
+      "userName": "Foo_Lishh",
+      "title": "[LEGEND 1] Se011Ep21 A NEW OBSESSION",
+      "viewerCount": 38,
       "language": "en",
-      "startedAt": "2026-12-05T03:39:55Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yawar_-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T09:43:40Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foo_lishh-{width}x{height}.jpg"
     },
     {
-      "userLogin": "yamichc",
-      "userName": "yamichc",
-      "title": "CUSTOMHEROCHAOS ОТ ЛУЧШЕГО ИГРОКА В МИРЕ !ДОНАТ !слот",
-      "viewerCount": 40,
-      "language": "ru",
-      "startedAt": "2026-12-04T13:35:24Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yamichc-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "donta4meow",
-      "userName": "五几牙シ",
-      "title": "",
-      "viewerCount": 40,
-      "language": "ru",
-      "startedAt": "2026-12-04T18:19:02Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_donta4meow-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "valent_on",
-      "userName": "valent_on",
-      "title": "MIDWAY of MADNESS - беру в пати ✅8к сапик✅",
+      "userLogin": "nyorion",
+      "userName": "nyorion",
+      "title": "ranked then fighting puppet man (ง’̀-‘́)ง",
       "viewerCount": 37,
-      "language": "ru",
-      "startedAt": "2026-12-04T20:33:52Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_valent_on-{width}x{height}.jpg"
+      "language": "en",
+      "startedAt": "2026-12-05T05:10:44Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyorion-{width}x{height}.jpg"
     },
     {
-      "userLogin": "yourdemonsname",
-      "userName": "yourdemonsname",
-      "title": "7.4k кери-плеерка // болею, поэтому практис (руиню матчмейкинг) + чек ивента",
-      "viewerCount": 36,
+      "userLogin": "kolchangenij",
+      "userName": "kolchangenij",
+      "title": "Чыrka4 promo haunted",
+      "viewerCount": 35,
       "language": "ru",
-      "startedAt": "2026-12-04T18:17:40Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yourdemonsname-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T12:27:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kolchangenij-{width}x{height}.jpg"
     },
     {
-      "userLogin": "yurnero4kaa",
-      "userName": "yurnero4kaa",
-      "title": "хочу стать лучше всех остальных..",
+      "userLogin": "smileyuuu",
+      "userName": "smileyuuu",
+      "title": "1/5 pos гринд до 7k mmr🤕 !tg !mmr !ds",
       "viewerCount": 33,
       "language": "ru",
-      "startedAt": "2026-12-05T01:27:39Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yurnero4kaa-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:33:17Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_smileyuuu-{width}x{height}.jpg"
     },
     {
-      "userLogin": "shendoy_",
-      "userName": "shendoy_",
-      "title": "12800>(7000) АКАДЕМКАЖДИ roadtop100 !iq !tg",
+      "userLogin": "rizeberry",
+      "userName": "RizeBerry",
+      "title": "нижний твич. 8300 эмэмэр / обучающий стрим",
+      "viewerCount": 33,
+      "language": "ru",
+      "startedAt": "2026-12-05T11:50:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rizeberry-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "667nurba",
+      "userName": "667nurba",
+      "title": "PVE в DOTA 2",
+      "viewerCount": 33,
+      "language": "ru",
+      "startedAt": "2026-12-05T08:11:10Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_667nurba-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "moe9times",
+      "userName": "moe9times",
+      "title": "stream for evil and irresponsible viewers",
+      "viewerCount": 32,
+      "language": "en",
+      "startedAt": "2026-12-05T08:32:54Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moe9times-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "alkashda",
+      "userName": "alkashda",
+      "title": "БЕЗУДЕРЖНОЕ ВЕСЕЛЬЕ, КАКОЙ СЮЖЕТ, КАКОЙ НАКАЛ!!",
       "viewerCount": 32,
       "language": "ru",
-      "startedAt": "2026-12-05T00:59:26Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shendoy_-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:35:58Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alkashda-{width}x{height}.jpg"
     },
     {
-      "userLogin": "memorynonsense",
-      "userName": "memorynonsense",
-      "title": "керри альтушка чистюлька ^э^ !tg",
+      "userLogin": "detskaya_travma",
+      "userName": "Detskaya_Travma",
+      "title": "[БЕЗ ЗАДЕРЖКИ] PlayTime vs Xtreme Gaming | DreamLeague Season 30 | !tg | !лига |",
       "viewerCount": 32,
       "language": "ru",
-      "startedAt": "2026-12-05T02:08:31Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_memorynonsense-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "jesus_quintana",
-      "userName": "JesuS_QuintanA",
-      "title": "Bienvenue dans la décheterie",
-      "viewerCount": 32,
-      "language": "fr",
-      "startedAt": "2026-12-04T20:54:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jesus_quintana-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "2000cvrsxd",
-      "userName": "2000cvrsxd",
-      "title": "новичок !tg",
-      "viewerCount": 31,
-      "language": "ru",
-      "startedAt": "2026-12-05T03:00:16Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_2000cvrsxd-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "samurai322",
-      "userName": "samurai322",
-      "title": "ИГРАЮ! ЕСЛИ ДРУЗЬЯ ПРИДУТ,ПОИГРАЕМ В ИВЕНТ!  | !tg",
-      "viewerCount": 31,
-      "language": "ru",
-      "startedAt": "2026-12-04T19:12:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_samurai322-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "qisayo",
-      "userName": "qisayo",
-      "title": "leverage 100x    !tg !ds",
-      "viewerCount": 30,
-      "language": "ru",
-      "startedAt": "2026-12-04T22:58:08Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qisayo-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "ortegu1",
-      "userName": "ortegu1",
-      "title": "L'Argento Season 9 /// Editeds 🆚 Team Agentes - Lower Bracket",
-      "viewerCount": 29,
-      "language": "es",
-      "startedAt": "2026-12-05T02:17:54Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ortegu1-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "ikzakai",
-      "userName": "ikzakai",
-      "title": "AUSNAHMEZUSTAND (Neue Deutsche Säge & Cyber Gunz Remix) DJ TÖRKE, LOKIMITDERMASKE (SLOWED & BASS BOOSTED)",
-      "viewerCount": 29,
-      "language": "ru",
-      "startedAt": "2026-12-04T18:20:33Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ikzakai-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "homuradoto",
-      "userName": "homuradoto",
-      "title": "Midlaner - obrigada @rampagepatron -SANDRA QUEEN IS BACK!!! - eventin novo",
-      "viewerCount": 28,
-      "language": "pt",
-      "startedAt": "2026-12-04T19:34:22Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_homuradoto-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "gamut",
-      "userName": "Gamut",
-      "title": "🤡 Clowning Around w/  Friends",
-      "viewerCount": 28,
-      "language": "en",
-      "startedAt": "2026-12-04T22:40:38Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gamut-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "oneshotki11",
-      "userName": "OneShotKi11",
-      "title": "MMR Giveaway // Funny AF // 1080p 60 fps",
-      "viewerCount": 28,
-      "language": "en",
-      "startedAt": "2026-12-05T01:20:47Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oneshotki11-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "bezkorysna_kopalyna",
-      "userName": "bezkorysna_kopalyna",
-      "title": "реарм -> яйцеслав -> півослав (4:6)",
-      "viewerCount": 27,
-      "language": "uk",
-      "startedAt": "2026-12-04T20:58:16Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bezkorysna_kopalyna-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "deabraba",
-      "userName": "DeaBraba",
-      "title": "BRABATHON PARTE 2 - DIA 13 // STREAM INFINITA  obrigada @bikeoriginal",
-      "viewerCount": 27,
-      "language": "pt",
-      "startedAt": "2026-12-04T12:52:10Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deabraba-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "fxckyall_",
-      "userName": "fxckyall_",
-      "title": "Игрок настроения пару каток",
-      "viewerCount": 27,
-      "language": "en",
-      "startedAt": "2026-12-04T21:03:13Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fxckyall_-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "lowreasy",
-      "userName": "Lowreasy",
-      "title": "IM SORRY IM LATE ✧*:･ﾟ✧  !discord !twitter",
-      "viewerCount": 25,
-      "language": "en",
-      "startedAt": "2026-12-04T23:30:30Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lowreasy-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "hloechkaaa",
-      "userName": "hloechkaaa",
-      "title": "🌙 скоро новая года",
-      "viewerCount": 25,
-      "language": "ru",
-      "startedAt": "2026-12-04T20:12:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hloechkaaa-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "ay0ungpsycho",
-      "userName": "ay0ungpsycho",
-      "title": "калибровка играю без ошибок сегодня фулл пот! !tg",
-      "viewerCount": 24,
-      "language": "ru",
-      "startedAt": "2026-12-04T19:53:59Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ay0ungpsycho-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "lari",
-      "userName": "Lari",
-      "title": "UPDATE DO DOTO",
-      "viewerCount": 23,
-      "language": "pt",
-      "startedAt": "2026-12-04T23:19:53Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lari-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "viktorlegacy",
-      "userName": "viktorlegacy",
-      "title": "🔥Причина существования вселенной  ⚔️TOP 1 ARC / TOP 1 Marci -> !fp !tg !ds !arc",
-      "viewerCount": 23,
-      "language": "ru",
-      "startedAt": "2026-12-04T23:09:53Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_viktorlegacy-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "skxrost",
-      "userName": "skxrost",
-      "title": "huskar ceo/в тюрьме сапортов нет. | !tg !playlist !guide",
-      "viewerCount": 23,
-      "language": "ru",
-      "startedAt": "2026-12-05T03:26:23Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skxrost-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "ssav1k",
-      "userName": "ssav1k",
-      "title": "road to 2k mmr 1.3k now 30brood 30keepoftheligh^^",
-      "viewerCount": 22,
-      "language": "ru",
-      "startedAt": "2026-12-04T22:48:32Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ssav1k-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "nefyrkay",
-      "userName": "nefyrkay",
-      "title": "все спят",
-      "viewerCount": 22,
-      "language": "ru",
-      "startedAt": "2026-12-04T20:26:27Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nefyrkay-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "pari_mixercup",
-      "userName": "pari_mixercup",
-      "title": "PARI Mixer Cup #8  |  Delay 5 minutes | cast by @MadeInAbysz",
-      "viewerCount": 22,
-      "language": "ru",
-      "startedAt": "2026-12-05T02:00:29Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pari_mixercup-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "haxitydota",
-      "userName": "HaxityDotA",
-      "title": "haha",
-      "viewerCount": 22,
-      "language": "en",
-      "startedAt": "2026-12-05T00:52:19Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_haxitydota-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "with_lisa",
-      "userName": "With_Lisa",
-      "title": "52 I'm Not Bad, I'm Just Testing Fall Damage",
-      "viewerCount": 22,
-      "language": "en",
-      "startedAt": "2026-12-05T02:36:56Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_with_lisa-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "uaipedin",
-      "userName": "uaipedin",
-      "title": "⛩️TEMPLO DO TATAQUE.⛩️  A PROXIMA DUVIDA. 285º dia fazendo o que tem que ser feito.",
-      "viewerCount": 21,
-      "language": "pt",
-      "startedAt": "2026-12-05T00:43:05Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_uaipedin-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "loshumbleboyz",
-      "userName": "loshumbleboyz",
-      "title": "manhana de dotitas",
-      "viewerCount": 21,
-      "language": "es",
-      "startedAt": "2026-12-05T03:04:48Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_loshumbleboyz-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "berserk_dota2_league_2",
-      "userName": "Berserk_Dota2_League_2",
-      "title": "Berserk League 04/12/2026 - Nigth Session",
-      "viewerCount": 20,
-      "language": "en",
-      "startedAt": "2026-12-04T22:09:38Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_berserk_dota2_league_2-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "demonyza_",
-      "userName": "demonyza_",
-      "title": "Dotinhas -   Apoie a live <3 !pix !comandos Muitooo obrigada @g4tts e @BikeOriginal (#lutoZerbini 🖤)",
-      "viewerCount": 19,
-      "language": "pt",
-      "startedAt": "2026-12-05T03:00:21Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_demonyza_-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "qquiety",
-      "userName": "qquiety",
-      "title": "НАШЛА имбу патча ✓ 400 ммр ✓ !судимость",
-      "viewerCount": 18,
-      "language": "ru",
-      "startedAt": "2026-12-04T21:30:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qquiety-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "kenwooood",
-      "userName": "kenwooood",
-      "title": "💔Lегендарный стрим на 0 онлайна💔",
-      "viewerCount": 18,
-      "language": "ru",
-      "startedAt": "2026-12-04T17:45:57Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kenwooood-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "gesiht",
-      "userName": "Gesiht",
-      "title": "Поясняю за гульское🎮🎬",
-      "viewerCount": 17,
-      "language": "ru",
-      "startedAt": "2026-12-04T20:03:50Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gesiht-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "cabano01",
-      "userName": "Cabano01",
-      "title": "Holo :v | pronto mini torneo hagan equipos | !confesion |yo el real 1% |❤️💛💚 !discord !c !slots | !banjo solo para subs",
-      "viewerCount": 17,
-      "language": "es",
-      "startedAt": "2026-12-05T02:01:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cabano01-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "yunagiselle",
-      "userName": "YunaGiselle",
-      "title": "🎄🎅🏻🧦☃️Armamos el arbolito(?) ;v!!!!🎄  🎅🏻🧦☃️MAÑANA TORNEO 10HS PERU",
-      "viewerCount": 17,
-      "language": "es",
-      "startedAt": "2026-12-04T21:02:34Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yunagiselle-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "iziarawr",
-      "userName": "iziarawr",
-      "title": "[R18+] Grind lang ulit ♥ | #UbisoftPartner #ad | !socials  ♥",
-      "viewerCount": 17,
-      "language": "tl",
-      "startedAt": "2026-12-04T23:01:11Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iziarawr-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "pepepainstv",
-      "userName": "pepepainsTV",
-      "title": "༺༻ mmr grinder 6500 MMR💀 PMA TrY H@RD Ya UgRaTb Vu CmOTReTb BreD He PuCaTb voice 0% - music 100% !tg !буст !faq ༺༻",
-      "viewerCount": 16,
-      "language": "ru",
-      "startedAt": "2026-12-05T00:46:54Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pepepainstv-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "saatora",
-      "userName": "saatora",
-      "title": "ВХОД: в кого угодно ВЫХОД: зачем",
-      "viewerCount": 16,
-      "language": "ru",
-      "startedAt": "2026-12-05T00:35:21Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_saatora-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "m1rinda_m",
-      "userName": "M1rinda_m",
-      "title": "!!!  !ТГ !ДОНАТ",
-      "viewerCount": 16,
-      "language": "ru",
-      "startedAt": "2026-12-05T01:11:03Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_m1rinda_m-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "drygalyok",
-      "userName": "Drygalyok",
-      "title": "ЛАБИРИНТ АГАНИМ ONLY🔥ПАТЧ 7.42а🔥БАЛАГАН БЕЗУМИЯ🔥НАШЕЛ ИМБУ🔥АП ММР🔥СТРИМ ДОТА 2🔥",
-      "viewerCount": 16,
-      "language": "ru",
-      "startedAt": "2026-12-04T22:08:23Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_drygalyok-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "slarky212",
-      "userName": "slarky212",
-      "title": "Предсмертная агония(бессоница/температура/апатия тимятся)",
-      "viewerCount": 16,
-      "language": "ru",
-      "startedAt": "2026-12-05T00:33:36Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_slarky212-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "rwxrob",
-      "userName": "rwxrob",
-      "title": "dota2 smurfing 😍",
-      "viewerCount": 16,
-      "language": "en",
-      "startedAt": "2026-12-04T14:18:13Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rwxrob-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "m1rrorky",
-      "userName": "m1rrorky",
-      "title": "/8050ммров на моем аккаунте/3POS/лысый + второй день зимы/Очень красивый и сильный и умный, учусь /\\/ ˁ˚ᴥ˚ˀ💦",
-      "viewerCount": 14,
-      "language": "ru",
-      "startedAt": "2026-12-05T03:21:51Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_m1rrorky-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "anynhageek",
-      "userName": "AnynhaGeek",
-      "title": "• 🔞| Drink Live | Em Busca do ancient dnv | Cogite apoiar !pix  e bora estender essa live!",
-      "viewerCount": 14,
-      "language": "pt",
-      "startedAt": "2026-12-04T20:09:30Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_anynhageek-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "100meska",
-      "userName": "100meska",
-      "title": "ZXC ЛОББИ КАНЕКИ КЕН",
-      "viewerCount": 14,
-      "language": "ru",
-      "startedAt": "2026-12-04T22:13:39Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_100meska-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "verushaolol",
-      "userName": "VerushaOlol",
-      "title": "дейлики -> дота-> дейлики",
-      "viewerCount": 13,
-      "language": "ru",
-      "startedAt": "2026-12-04T22:28:40Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_verushaolol-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "anuutok",
-      "userName": "anuutok",
-      "title": "just seeing what happens, may not be long",
-      "viewerCount": 13,
-      "language": "en",
-      "startedAt": "2026-12-05T01:21:15Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_anuutok-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "coldfireball92",
-      "userName": "Coldfireball92",
-      "title": "Yikes",
-      "viewerCount": 12,
-      "language": "en",
-      "startedAt": "2026-12-04T23:47:01Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_coldfireball92-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "midorichannnn",
-      "userName": "midorichannnn",
-      "title": "AY MI DOTITA :#!!!",
-      "viewerCount": 12,
-      "language": "es",
-      "startedAt": "2026-12-04T17:08:11Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_midorichannnn-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "susandy_",
-      "userName": "susandy_",
-      "title": "si no sale el token desinstalo el dota",
-      "viewerCount": 12,
-      "language": "es",
-      "startedAt": "2026-12-04T23:01:45Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_susandy_-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "rafyx3",
-      "userName": "RAFYX3",
-      "title": "🟢🔴PRÓXIMO RETO?? SERA ANCESTRO?🔴🟢DOTITAS🔥",
-      "viewerCount": 11,
-      "language": "es",
-      "startedAt": "2026-12-04T23:34:15Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rafyx3-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "luaaaaaaaa",
-      "userName": "Luaaaaaaaa",
-      "title": "Zilhões de Luas... Um pouco de tempo...🌙",
-      "viewerCount": 11,
-      "language": "pt",
-      "startedAt": "2026-12-04T22:23:19Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_luaaaaaaaa-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "k1gbr",
-      "userName": "k1gBR",
-      "title": "!heroi !pix !party !mmr  dota 2 enjoyer - (divine bracket)",
-      "viewerCount": 11,
-      "language": "pt",
-      "startedAt": "2026-12-05T00:03:17Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_k1gbr-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "chingis_haan",
-      "userName": "CHINGIS_HAAN",
-      "title": "12 часовой стрим",
-      "viewerCount": 11,
-      "language": "ru",
-      "startedAt": "2026-12-04T19:25:47Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chingis_haan-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "mikasamr",
-      "userName": "mikasamr",
-      "title": "стримерша в депресии, слушает депрессивную музыку",
-      "viewerCount": 11,
-      "language": "ru",
-      "startedAt": "2026-12-05T03:26:53Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikasamr-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "21nowayout",
-      "userName": "21nowayout",
-      "title": "хай винрейт, ноу тильт| 5pos",
-      "viewerCount": 10,
-      "language": "ru",
-      "startedAt": "2026-12-04T19:46:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_21nowayout-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "slayerocni",
-      "userName": "SlayerOCNI",
-      "title": "Farmeando Ando - Sale su Dotita y su Diablo",
-      "viewerCount": 9,
-      "language": "es",
-      "startedAt": "2026-12-05T01:44:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_slayerocni-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "grentxdd",
-      "userName": "grentxdd",
-      "title": "pt 6k",
-      "viewerCount": 8,
-      "language": "pt",
-      "startedAt": "2026-12-05T01:06:17Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grentxdd-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "sololisten",
-      "userName": "sololisten",
-      "title": "Good Music, Games, People",
-      "viewerCount": 2,
-      "language": "ru",
-      "startedAt": "2026-12-05T02:49:33Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sololisten-{width}x{height}.jpg"
+      "startedAt": "2026-12-05T10:12:51Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detskaya_travma-{width}x{height}.jpg"
     }
   ]
 }
