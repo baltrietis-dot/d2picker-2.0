@@ -1,900 +1,909 @@
 {
-  "lastUpdated": "2026-12-19T13:36:28.474Z",
-  "expiresAt": "2026-12-19T14:36:28.474Z",
+  "lastUpdated": "2026-12-19T17:50:56.259Z",
+  "expiresAt": "2026-12-19T18:50:56.259Z",
   "gameId": "29595",
   "gameName": "Dota 2",
   "source": "twitch-helix",
   "streams": [
     {
+      "userLogin": "avice",
+      "userName": "avice",
+      "title": "Streamers League #4 | Avice Team [1:1] Lizok_ssk Team | bo3 | delay 90s !tg !BETBOOM !мерч",
+      "viewerCount": 15726,
+      "language": "ru",
+      "startedAt": "2026-12-19T15:17:20Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_avice-{width}x{height}.jpg"
+    },
+    {
       "userLogin": "lizok_ssk",
       "userName": "lizok_ssk",
-      "title": "Lizok_ssk Team [0:1] Stray Team | Streamers League #4 | bo3 | delay 90s | !состав",
-      "viewerCount": 8887,
+      "title": "Lizok_ssk Team [1:1] Avice Team | Streamers League #4 | bo3 | delay 90s | !состав",
+      "viewerCount": 11979,
       "language": "ru",
       "startedAt": "2026-12-19T12:10:04Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lizok_ssk-{width}x{height}.jpg"
     },
     {
-      "userLogin": "stray228",
-      "userName": "Stray228",
-      "title": "Играем vs LIZOK | bo3 Streamers League #4 ЗАДЕРЖКА 90с !tg !bb !wow !воппер !MLBB !wb",
-      "viewerCount": 7211,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:21:13Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stray228-{width}x{height}.jpg"
+      "userLogin": "gorgc",
+      "userName": "Gorgc",
+      "title": "Collapse team vs Gorgc team - Streamer tournament - Seeding match",
+      "viewerCount": 6303,
+      "language": "en",
+      "startedAt": "2026-12-19T14:53:36Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gorgc-{width}x{height}.jpg"
     },
     {
       "userLogin": "watsondoto",
       "userName": "watsondoto",
-      "title": "играю стримерс батл против стрея !tg @lizok_ssk @salamat1doto @mangekyou_14 @arctraining",
-      "viewerCount": 4898,
+      "title": "играю стримерс батл против авичи !tg @lizok_ssk @salamat1doto @mangekyou_14 @arctraining",
+      "viewerCount": 5571,
       "language": "ru",
       "startedAt": "2026-12-19T12:11:04Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_watsondoto-{width}x{height}.jpg"
     },
     {
-      "userLogin": "admiralbulldog",
-      "userName": "AdmiralBulldog",
-      "title": "🎁🎉26 YEAR OLD TODAY 🎁🎉BIRTHDAY STREAM 🔴24/7 STREAM 👉 @admiralbulldog247 🔴PRIME 🔴YOUNG 🔴SHREDDED 🔴LUSCIOUS HAIR 🔴",
-      "viewerCount": 2923,
-      "language": "en",
-      "startedAt": "2026-12-19T08:02:51Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_admiralbulldog-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "vovapain",
-      "userName": "Vovapain",
-      "title": "🔴 [1:0] vs. LIZOK | bo3 🏆 Streamers League #4 ⚔️ ЗАДЕРЖКА 90с. ⏲️ /w @iltw1 @Stray228 @dkfogas1 @waveformn | !tg !bb !бк !лига",
-      "viewerCount": 2814,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:58:18Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vovapain-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "just_ns",
-      "userName": "just_ns",
-      "title": "ЧЕЛОВЕК-ДОТЕР ИГРАЕТ В ДОТУ 2 ВЕЧЕРОМ ТРЕНА | !winline !мерч !tg",
-      "viewerCount": 2552,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:46:01Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_just_ns-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "seregagibon",
-      "userName": "seregagibon",
-      "title": "Выстоим на джаге даже 1vs9",
-      "viewerCount": 2053,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:23:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seregagibon-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "kasumiritsu",
-      "userName": "kasumiritsu",
-      "title": "Тихий гринд в миду | summoner life  !tg",
-      "viewerCount": 2001,
-      "language": "ru",
-      "startedAt": "2026-12-19T13:19:14Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kasumiritsu-{width}x{height}.jpg"
-    },
-    {
       "userLogin": "mangekyou_14",
       "userName": "mangekyou_14",
-      "title": "1win Streamers League | Team Lizok_ssk [0:1] Team Stray | Group Stage | Bo3",
-      "viewerCount": 1907,
+      "title": "1win Streamers League | Team Lizok_ssk [0:1] Team Avice | Group Stage | Bo3",
+      "viewerCount": 2241,
       "language": "ru",
       "startedAt": "2026-12-19T12:12:45Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mangekyou_14-{width}x{height}.jpg"
     },
     {
-      "userLogin": "cisdota2",
-      "userName": "CISdota2",
-      "title": "7Hope vs Monaspa | CIS BATTLE 5 | @ALRuMtv",
-      "viewerCount": 1745,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:30:12Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cisdota2-{width}x{height}.jpg"
-    },
-    {
       "userLogin": "1win_dota_ru",
       "userName": "1win_dota_ru",
-      "title": "1win Streamers League #4 | Team Stray228 [1:0] Team Lizok_ssk | Group Stage | Bo3 | by @ArsZeeqq & @shachlos",
-      "viewerCount": 1649,
+      "title": "1win Streamers League #4 | Team Avice [1:1] Team Lizok_ssk | Group Stage | Bo3 | by @artem1daaa & @sheyl311",
+      "viewerCount": 2201,
       "language": "ru",
       "startedAt": "2026-12-19T11:27:13Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_1win_dota_ru-{width}x{height}.jpg"
     },
     {
-      "userLogin": "dendi",
-      "userName": "Dendi",
-      "title": "SILENCER mid? or anything else?",
-      "viewerCount": 1394,
-      "language": "en",
-      "startedAt": "2026-12-19T12:02:46Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dendi-{width}x{height}.jpg"
+      "userLogin": "cisdota2",
+      "userName": "CISdota2",
+      "title": "Zero Tenacity vs ggsel | CIS BATTLE 5 | @Neret17",
+      "viewerCount": 2180,
+      "language": "ru",
+      "startedAt": "2026-12-19T10:30:12Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cisdota2-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "judah_xx",
+      "userName": "judah_xx",
+      "title": "7000/night | !tg !gta !win",
+      "viewerCount": 2032,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:00:10Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_judah_xx-{width}x{height}.jpg"
     },
     {
       "userLogin": "alohadancetv",
       "userName": "ALOHADANCETV",
-      "title": "road to rank 1 !tg !bc !челлендж",
-      "viewerCount": 1193,
+      "title": "TEAM LIZOK VS COOMAN !tg !bc !челлендж",
+      "viewerCount": 1815,
       "language": "ru",
-      "startedAt": "2026-12-19T10:04:41Z",
+      "startedAt": "2026-12-19T15:09:03Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alohadancetv-{width}x{height}.jpg"
     },
     {
-      "userLogin": "rainxmakerq",
-      "userName": "rainxmakerq",
-      "title": "!буст Кащу турик @serligolive /w/ @nekoartq Набор формы | 37/100 побед подряд на инвокере (0)",
-      "viewerCount": 1092,
+      "userLogin": "rostikfacekid",
+      "userName": "rostikfacekid",
+      "title": "🏆ЗИМНИЙ КУБОК [1:1] реванш vs @watsondoto @lizok_ssk 🏆 @avice @earthq__ @blindzonexgod @justcooman ДОНАТЫ ОФФ",
+      "viewerCount": 1766,
       "language": "ru",
-      "startedAt": "2026-12-19T09:58:32Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rainxmakerq-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:07:00Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rostikfacekid-{width}x{height}.jpg"
     },
     {
-      "userLogin": "deniedbythecreeps",
-      "userName": "DeniedByTheCreeps",
-      "title": "$10 FREE SIGNUP for all - DOTA + SLOTS - New sponsor, deposit skins and play.",
-      "viewerCount": 1011,
-      "language": "en",
-      "startedAt": "2026-12-19T13:09:21Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deniedbythecreeps-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "overpow",
-      "userName": "Overpow",
-      "title": "ツ EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE !Malina !Betclic !Eneba !Holy !Pirateswap !g4 #reklama",
-      "viewerCount": 973,
-      "language": "pl",
-      "startedAt": "2026-12-19T09:30:55Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_overpow-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "iseedeadp3ople",
-      "userName": "iseedeadp3ople",
-      "title": "෴ ҉҉ ҉҉෴ 🥶забрали компьютер из-за деятельности в интернете  ෴ ҉҉ ҉҉෴ !tg !pari !100",
-      "viewerCount": 870,
+      "userLogin": "deepins02_740669",
+      "userName": "deepins02_740669",
+      "title": "deepins dipins дипинс диппинс",
+      "viewerCount": 1387,
       "language": "ru",
-      "startedAt": "2026-12-19T10:29:03Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iseedeadp3ople-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:45:18Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins02_740669-{width}x{height}.jpg"
     },
     {
-      "userLogin": "shevronin",
-      "userName": "SHEVRONIN",
-      "title": "ПРОДОЛЖАЕМ ПРОХОДИТЬ GTA | 4 ГЛАВА | ДАЛЕЕ DOTA !tg !рокет",
-      "viewerCount": 825,
+      "userLogin": "maxigame7",
+      "userName": "maxigame7",
+      "title": "Фармим на миду",
+      "viewerCount": 1106,
       "language": "ru",
-      "startedAt": "2026-12-19T10:36:40Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shevronin-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:43:40Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maxigame7-{width}x{height}.jpg"
     },
     {
-      "userLogin": "misolo3",
-      "userName": "misolo3",
-      "title": "АПАЮ ТИТАНА НАШЕЛ ИМБУ | !тг !winline |",
-      "viewerCount": 821,
+      "userLogin": "earthq__",
+      "userName": "EARTHQ__",
+      "title": "1w Streamers League Team Avice vs Team LIZOK [1-1] !ggsel !сбер !bk !судимости !долг",
+      "viewerCount": 1002,
       "language": "ru",
-      "startedAt": "2026-12-19T13:07:00Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_misolo3-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "romank0f",
-      "userName": "romank0f",
-      "title": "учусь играть спустя год | !tg | !clip | !!!",
-      "viewerCount": 764,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:48:53Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_romank0f-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "6ara6asha",
-      "userName": "6ara6asha",
-      "title": "🛑 2 ЯДРА ПРОЦЕССОР И ДОТА 2 🛑 !tg",
-      "viewerCount": 682,
-      "language": "en",
-      "startedAt": "2026-12-19T13:18:28Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_6ara6asha-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:06:32Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_earthq__-{width}x{height}.jpg"
     },
     {
       "userLogin": "radika1fa",
       "userName": "RadiKa1fa",
       "title": "ЗДАРОВА | !тг !бусти !ggsel",
-      "viewerCount": 646,
+      "viewerCount": 804,
       "language": "ru",
       "startedAt": "2026-12-19T12:41:02Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_radika1fa-{width}x{height}.jpg"
     },
     {
-      "userLogin": "vtunedota",
-      "userName": "vtunedota",
-      "title": "top30✅9500MMR✅ROAD TO 10k",
-      "viewerCount": 618,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:29:05Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vtunedota-{width}x{height}.jpg"
+      "userLogin": "seucreysonreborn",
+      "userName": "seucreysonreborn",
+      "title": "9,5k ATUAL CAMPEÃO BRASILEIRO - VAMU RI - 322 Q.I. 1300 TESTOTERONE !site !social !bmbr !flow !pix !scorpion",
+      "viewerCount": 747,
+      "language": "pt",
+      "startedAt": "2026-12-19T15:15:55Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_seucreysonreborn-{width}x{height}.jpg"
     },
     {
-      "userLogin": "saivo7",
-      "userName": "SaiVo7",
-      "title": "Пациент Рехаба, sAIvol, sigma !румтур !tg",
-      "viewerCount": 596,
+      "userLogin": "rouszztrash",
+      "userName": "rouszztrash",
+      "title": "8400 carry / андеграунд стример / Phantom Lancer / Саня / анимешникам тут не рады",
+      "viewerCount": 656,
       "language": "ru",
-      "startedAt": "2026-12-19T09:43:50Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_saivo7-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T13:48:24Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rouszztrash-{width}x{height}.jpg"
     },
     {
-      "userLogin": "justhatemeeecatq",
-      "userName": "JUSTHATEMEEECATQ",
-      "title": "6500ммр калиба! !трек !тг !пати !буст !донатх !донат",
-      "viewerCount": 542,
+      "userLogin": "thelabuten",
+      "userName": "TheLabuten",
+      "title": "Топ 100 феникс СНГ?  !стим",
+      "viewerCount": 533,
       "language": "ru",
-      "startedAt": "2026-12-19T10:52:49Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_justhatemeeecatq-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:42:50Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thelabuten-{width}x{height}.jpg"
     },
     {
-      "userLogin": "m1crostep",
-      "userName": "m1crostep",
-      "title": "1 x 1 tournament sf zxc m1crostep dragondamob sponsor",
-      "viewerCount": 517,
+      "userLogin": "dkfogas1",
+      "userName": "dkfogas1",
+      "title": "СМОТРИМ w @Stray228 1win Streamers League - avice Team vs lizok_ssk Team | bo3 | delay 90s | ! tg лига !донат !MLBB",
+      "viewerCount": 460,
       "language": "ru",
-      "startedAt": "2026-12-19T12:00:23Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_m1crostep-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:31:40Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dkfogas1-{width}x{height}.jpg"
     },
     {
-      "userLogin": "snessh",
-      "userName": "snessh",
-      "title": "ПЛОТНЕЙШАЯ ПРОСОЛКА В КАЖДОЙ НА МИДЕ ХАЙ ММР !Зеленый",
-      "viewerCount": 486,
+      "userLogin": "nolame00",
+      "userName": "nolame00",
+      "title": "ГО",
+      "viewerCount": 444,
       "language": "ru",
-      "startedAt": "2026-12-19T08:38:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snessh-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:01:56Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nolame00-{width}x{height}.jpg"
     },
     {
-      "userLogin": "ya4iller",
-      "userName": "ya4ILLER",
-      "title": "[БЕЗ ЗАДЕРЖКИ] PuckChamp vs Kalmychata | EPL MASTERS 4 | @neloboda !TG !BC !HQD",
-      "viewerCount": 416,
+      "userLogin": "lemchanskiy",
+      "userName": "lemchanskiy",
+      "title": "Балаган 14/31 ✞  Carry mindset ✞ ММР --> Маловато",
+      "viewerCount": 420,
       "language": "ru",
-      "startedAt": "2026-12-19T09:52:24Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ya4iller-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "kolyakaban68",
-      "userName": "kolyakaban68",
-      "title": "grind mmr season 2026 8500 стримлю каждый день day 57/365   | !tg",
-      "viewerCount": 317,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:04:55Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kolyakaban68-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "welskiy",
-      "userName": "welskiy",
-      "title": "ПРОБИЛ ПОТОЛОК 7К ММРОВ НА СИГНЕ | !1x",
-      "viewerCount": 309,
-      "language": "ru",
-      "startedAt": "2026-12-19T09:05:02Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_welskiy-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "rizhiywisper",
-      "userName": "rizhiywisper",
-      "title": "🎉ТОП 1 БРУДА ИГРАЕТ С КУЗЕНАМИ🎉 @kaicenat @loloshka🏆 9000 MMR🏆 ЛЕГЕНДА 🏆 !tg !sc !кепка",
-      "viewerCount": 296,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:38:06Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rizhiywisper-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "lookatmenowr",
-      "userName": "lookatmenowr",
-      "title": "ждите",
-      "viewerCount": 295,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:43:58Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lookatmenowr-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:06:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lemchanskiy-{width}x{height}.jpg"
     },
     {
       "userLogin": "dontluckme",
       "userName": "dontluckme",
       "title": "Стрим только для крутых.",
-      "viewerCount": 289,
+      "viewerCount": 388,
       "language": "ru",
-      "startedAt": "2026-12-19T12:44:14Z",
+      "startedAt": "2026-12-19T16:52:17Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dontluckme-{width}x{height}.jpg"
     },
     {
-      "userLogin": "sorrybabysorry",
-      "userName": "sorrybabysorry",
-      "title": "тильт",
-      "viewerCount": 287,
-      "language": "en",
-      "startedAt": "2026-12-19T12:43:37Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sorrybabysorry-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "dkfogas1",
-      "userName": "dkfogas1",
-      "title": "1win Streamers League - BUDKA Team vs lizok_ssk Team | Bo3 | delay 90s! tg лига !донат !MLBB",
-      "viewerCount": 285,
+      "userLogin": "hxtehxtehxtehxte",
+      "userName": "HXTEHXTEHXTEHXTE",
+      "title": "безумие 50, чат читаю редко, фулл фокус, на большинство вопросов ответит @sanya_no_uta !ds !tg /w @MrMidi @matush22833",
+      "viewerCount": 380,
       "language": "ru",
-      "startedAt": "2026-12-19T12:09:22Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dkfogas1-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:18:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hxtehxtehxtehxte-{width}x{height}.jpg"
     },
     {
-      "userLogin": "duftpunkprince",
-      "userName": "duftpunkprince",
-      "title": "Учусь играть на четверке =) всем позитива=) I !bb !втб",
-      "viewerCount": 281,
-      "language": "en",
-      "startedAt": "2026-12-19T12:44:14Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_duftpunkprince-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "tastymob",
-      "userName": "tastymob",
-      "title": "ау !caser !up",
-      "viewerCount": 274,
+      "userLogin": "mont1ww",
+      "userName": "MONT1ww",
+      "title": "🪼🛑 DOTA2 САМЫЙ ЖОСТКИЙ НА РАЙОНЕ 10к ММР @kalashik26 | PROMO - MONT1ww | !tg | !famq | !donat | !res | !sens | !winline |",
+      "viewerCount": 336,
       "language": "ru",
-      "startedAt": "2026-12-19T12:44:52Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tastymob-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:36:15Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mont1ww-{width}x{height}.jpg"
     },
     {
-      "userLogin": "reaven_0k",
-      "userName": "reaven_0k",
-      "title": "140 iq амбассадор зеленых треугольников ищу лихок сск хочу с ней 1вс1",
-      "viewerCount": 274,
+      "userLogin": "z1robtw",
+      "userName": "z1robtw",
+      "title": "🚀МАМА Я СТРИМЕР СМОТРИ ПОД ГЛАЗАМИ ДЛЯ ДЕНЕГ МЕШКИ🚀",
+      "viewerCount": 332,
       "language": "ru",
-      "startedAt": "2026-12-19T13:03:06Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_reaven_0k-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:04:22Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z1robtw-{width}x{height}.jpg"
     },
     {
-      "userLogin": "xcaliburye",
-      "userName": "XcaliburYe",
-      "title": "Playing to win. former !rank1 !coaching",
-      "viewerCount": 271,
-      "language": "en",
-      "startedAt": "2026-12-19T11:39:47Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xcaliburye-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "underarmor116",
-      "userName": "underarmor116",
-      "title": "довел до слез я артемий лебедев",
-      "viewerCount": 260,
-      "language": "en",
-      "startedAt": "2026-12-19T13:17:18Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_underarmor116-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "follow4ce",
-      "userName": "follow4ce",
-      "title": "Аналитика CIS BATTLE И EPL 🤡 | СТАВКИ !TG | ПОЯВИЛАСЬ ПРИВАТНАЯ ГРУППА 🤡 🤡 🤡",
-      "viewerCount": 256,
+      "userLogin": "kolyakaban68",
+      "userName": "kolyakaban68",
+      "title": "grind mmr season 2026 8500 стримлю каждый день day 57/365   | !tg",
+      "viewerCount": 326,
       "language": "ru",
-      "startedAt": "2026-12-19T09:40:32Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_follow4ce-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T10:04:55Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kolyakaban68-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "1possessed",
+      "userName": "1possessed",
+      "title": "road to 8k (7800) / 1pos / стрим для спящих бизнесменов  !tg !dgrade",
+      "viewerCount": 317,
+      "language": "ru",
+      "startedAt": "2026-12-19T15:00:57Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_1possessed-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "lookatmenowr",
+      "userName": "lookatmenowr",
+      "title": "ждите",
+      "viewerCount": 308,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:52:28Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lookatmenowr-{width}x{height}.jpg"
     },
     {
       "userLogin": "cispapa",
       "userName": "CISpapa",
-      "title": "Monaspa - 7Hope eSports | CIS BATTLE 5 | !фри | !free | !тг | без задержки",
-      "viewerCount": 242,
+      "title": "Zero Tenacity - GGSL | CIS BATTLE 5 | !фри | !free | !тг | без задержки",
+      "viewerCount": 297,
       "language": "ru",
       "startedAt": "2026-12-19T10:29:16Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cispapa-{width}x{height}.jpg"
     },
     {
-      "userLogin": "maddogsleague",
-      "userName": "maddogsleague",
-      "title": "🔴 Dota2: Mad Dogs League | Immortal Squad vs  Peacekeepers (0:0)",
-      "viewerCount": 230,
+      "userLogin": "underarmor116",
+      "userName": "underarmor116",
+      "title": "довел до слез я артемий лебедев",
+      "viewerCount": 292,
       "language": "en",
-      "startedAt": "2026-12-19T07:50:22Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maddogsleague-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:52:41Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_underarmor116-{width}x{height}.jpg"
     },
     {
-      "userLogin": "ueyo",
-      "userName": "ueyo",
-      "title": "поз 3 ботинок 🥾 !бусти",
+      "userLogin": "sorrybabysorry",
+      "userName": "sorrybabysorry",
+      "title": "тильт",
+      "viewerCount": 284,
+      "language": "en",
+      "startedAt": "2026-12-19T16:52:48Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sorrybabysorry-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "tastymob",
+      "userName": "tastymob",
+      "title": "ау !caser !up",
+      "viewerCount": 277,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:51:51Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tastymob-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "duftpunkprince",
+      "userName": "duftpunkprince",
+      "title": "Учусь играть на четверке =) всем позитива=) I !bb !втб",
+      "viewerCount": 260,
+      "language": "en",
+      "startedAt": "2026-12-19T16:52:21Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_duftpunkprince-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "ruslandvip",
+      "userName": "RUSLANDVIP",
+      "title": "Тестирую ковид день 2  | !тг",
+      "viewerCount": 251,
+      "language": "ru",
+      "startedAt": "2026-12-19T12:14:37Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ruslandvip-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "ya4iller",
+      "userName": "ya4ILLER",
+      "title": "[БЕЗ ЗАДЕРЖКИ]  PuckChamp vs Spirit Academy | EPL MASTERS 4 | @neloboda !TG !BC !HQD",
+      "viewerCount": 244,
+      "language": "ru",
+      "startedAt": "2026-12-19T09:52:24Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ya4iller-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "kolight666",
+      "userName": "kolight666",
+      "title": "// !mycs2",
       "viewerCount": 229,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:07:41Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ueyo-{width}x{height}.jpg"
+      "language": "en",
+      "startedAt": "2026-12-19T16:39:52Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kolight666-{width}x{height}.jpg"
     },
     {
-      "userLogin": "poisonika",
-      "userName": "poisonika",
-      "title": "⭐pma tryharddd⭐#надомашнем ⭐ !tg !winline",
-      "viewerCount": 195,
+      "userLogin": "blackarhangel",
+      "userName": "BLACKARHANGEL",
+      "title": "Играем в доту НА ПОБЕДУ 4/5 POS",
+      "viewerCount": 216,
       "language": "ru",
-      "startedAt": "2026-12-19T09:51:12Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_poisonika-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T13:38:31Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_blackarhangel-{width}x{height}.jpg"
     },
     {
-      "userLogin": "onebosh",
-      "userName": "OneBosh",
-      "title": "🔥 ПРОКЛЯТИЕ 24-Й СНЯТО?! СЕГОДНЯ ВРЫВАЕМСЯ НА 25-Ю? 🎪 БАЛАГАН БЕЗУМИЯ | ПУТЬ К 50+ | !TG",
-      "viewerCount": 195,
+      "userLogin": "vj0peraze",
+      "userName": "vj0peraze",
+      "title": "отдал микрофон другу реперу сорян у меня айфон цвет бургунди!!!! я смотритель ты потребитель вот такая вот женственность женская иду в клуб",
+      "viewerCount": 207,
       "language": "ru",
-      "startedAt": "2026-12-19T06:17:45Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_onebosh-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:54:13Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vj0peraze-{width}x{height}.jpg"
     },
     {
-      "userLogin": "kdacast2",
-      "userName": "KDAcast2",
-      "title": "Team Resilience - Cloud Rising | ESL Challenger China Season 4",
+      "userLogin": "xibbe",
+      "userName": "Xibbe",
+      "title": "BLEH",
+      "viewerCount": 197,
+      "language": "en",
+      "startedAt": "2026-12-19T14:16:37Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xibbe-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "fichhma",
+      "userName": "fichhma",
+      "title": "вечерний слив  добрался до нижнего потолка",
+      "viewerCount": 196,
+      "language": "ru",
+      "startedAt": "2026-12-19T17:22:33Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fichhma-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "eccobladee2k",
+      "userName": "eccobladee2k",
+      "title": "🤟Streamers League #4 | Avice Team [0:0] Lizok_ssk Team | bo3  🤟 | дахак и uselessmouth 👈 отец и мать | китай-город дом",
       "viewerCount": 192,
       "language": "ru",
-      "startedAt": "2026-12-19T04:59:15Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdacast2-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "maxon_live_4401366",
-      "userName": "MAXON_LIVE_4401366",
-      "title": "MAXON! теги для поиска: ЗУБАРЕВ ЛОРД БУСТЕР ЛУДОЖОП ЕГОРКРИД ЕГОРКРИД vitus vitus_tv медисон евелон zubarefff zubarev зубареффф хованский",
-      "viewerCount": 181,
-      "language": "ru",
-      "startedAt": "2026-12-19T13:30:27Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maxon_live_4401366-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "mipo_mapo_meepo",
-      "userName": "mipo_mapo_meepo",
-      "title": "Я БУДУ НА ВЕРШИНЕ! БУДУЩАЯ ЗВЕЗДА DOTA2! (•`_´•)",
-      "viewerCount": 166,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:31:04Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mipo_mapo_meepo-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "belonytv",
-      "userName": "BelonyTV",
-      "title": "8803 MMR [IMMORTAL DRAFT] МАТЧМЕЙКІНГ",
-      "viewerCount": 165,
-      "language": "uk",
-      "startedAt": "2026-12-19T08:40:47Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_belonytv-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "bzzisperfect",
-      "userName": "BzzIsPerfect",
-      "title": "ЛУДИМ НА ТИР-2 ТУРИКАХ | ЗАШЁЛ КФ 1248 !TG",
-      "viewerCount": 161,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:21:18Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bzzisperfect-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T14:29:18Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eccobladee2k-{width}x{height}.jpg"
     },
     {
       "userLogin": "attacker",
       "userName": "Attacker",
       "title": "dota2rank1road",
-      "viewerCount": 136,
+      "viewerCount": 150,
       "language": "en",
-      "startedAt": "2026-12-19T12:50:37Z",
+      "startedAt": "2026-12-19T17:30:10Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_attacker-{width}x{height}.jpg"
     },
     {
-      "userLogin": "bolt_ru",
-      "userName": "bolt_ru",
-      "title": "7Hope eSports - Monaspa | CIS Battle 5 |  NO DELAY БЕЗ ЗАДЕРЖКИ",
-      "viewerCount": 133,
+      "userLogin": "onebosh",
+      "userName": "OneBosh",
+      "title": "🔥 ПРОКЛЯТИЕ 24-Й СНЯТО?! СЕГОДНЯ ВРЫВАЕМСЯ НА 25-Ю? 🎪 БАЛАГАН БЕЗУМИЯ | ПУТЬ К 50+ | !TG",
+      "viewerCount": 145,
       "language": "ru",
-      "startedAt": "2026-12-19T02:45:17Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bolt_ru-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T06:17:45Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_onebosh-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "deman_game",
+      "userName": "deman_game",
+      "title": "НОВЫЙ ПАТЧ 7.42а ! Играем только Балаган БЕЗУМИЯ 5 сложность 4/31  Ищем имбу патча! Арканы за балы канала!  ! Dota 2| Дота 2|",
+      "viewerCount": 135,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:59:15Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deman_game-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "maxon_live_9561915",
+      "userName": "MAXON_LIVE_9561915",
+      "title": "MAXON! теги для поиска: ЗУБАРЕВ ЛОРД БУСТЕР ЛУДОЖОП ЕГОРКРИД ЕГОРКРИД vitus vitus_tv медисон евелон zubarefff zubarev зубареффф хованский",
+      "viewerCount": 134,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:43:32Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maxon_live_9561915-{width}x{height}.jpg"
     },
     {
       "userLogin": "sysman_",
       "userName": "sysman_",
-      "title": "7Hope eSports vs Monaspa | CIS Battle 5 | !tg | !тг | !бк",
-      "viewerCount": 127,
+      "title": "Zero Tenacity vs GGSL | CIS Battle 5 | !tg | !тг | !бк",
+      "viewerCount": 132,
       "language": "ru",
       "startedAt": "2026-12-19T10:40:05Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sysman_-{width}x{height}.jpg"
     },
     {
-      "userLogin": "tankzor",
-      "userName": "tankzor",
-      "title": "5 лвл огневой мощи покоряет фейсет | !tg !winline !csboom !розыгрыш",
-      "viewerCount": 127,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:16:14Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tankzor-{width}x{height}.jpg"
+      "userLogin": "godhunt",
+      "userName": "GodHunt",
+      "title": "Dota 2 solo? Positive Vibes ofc",
+      "viewerCount": 126,
+      "language": "uk",
+      "startedAt": "2026-12-19T16:49:51Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_godhunt-{width}x{height}.jpg"
     },
     {
-      "userLogin": "betbist",
-      "userName": "betbist",
-      "title": "7Hope eSports - Monaspa | CIS Battle 5 | by @betbist",
+      "userLogin": "otakerdota",
+      "userName": "otakerdota",
+      "title": "9000 | долблю пабы | 150 rank carry  | готовлюсь к стримерс батлу | !тирлист !тирлист !тирлист",
       "viewerCount": 123,
       "language": "ru",
-      "startedAt": "2026-12-19T10:42:30Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_betbist-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T14:14:41Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_otakerdota-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "fuzer",
+      "userName": "Fuzer",
+      "title": "Kai tää seinän voittaa,,,",
+      "viewerCount": 123,
+      "language": "fi",
+      "startedAt": "2026-12-19T16:03:01Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fuzer-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "4ivan",
+      "userName": "4ivan",
+      "title": "NIGHT PUBS POS 1 RANK 400. LISIY  TUTA. VSEM KU",
+      "viewerCount": 123,
+      "language": "ru",
+      "startedAt": "2026-12-19T17:28:54Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_4ivan-{width}x{height}.jpg"
     },
     {
       "userLogin": "lamm1k",
       "userName": "lamm1k",
-      "title": "7Hope eSports vs Monaspa | CIS BATTLE 5 | CIS BATTLE 5 | !tg @lamm1k",
-      "viewerCount": 122,
+      "title": "Zero Tenacity vs GGSL | CIS BATTLE 5 | CIS BATTLE 5 | !tg @lamm1k",
+      "viewerCount": 117,
       "language": "ru",
       "startedAt": "2026-12-19T10:51:25Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamm1k-{width}x{height}.jpg"
     },
     {
+      "userLogin": "sanekingg",
+      "userName": "sanekingg",
+      "title": "Иногда думаю ( очень редко)  7300mmr !тг  !плейлист",
+      "viewerCount": 115,
+      "language": "ru",
+      "startedAt": "2026-12-19T14:15:32Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanekingg-{width}x{height}.jpg"
+    },
+    {
       "userLogin": "neret17",
       "userName": "neret17",
-      "title": "[БЕЗ ЗАДЕРЖКИ]  7Hope eSports  vs Monaspa  | CIS BATTLE 5 | @Neret17",
-      "viewerCount": 122,
+      "title": "[БЕЗ ЗАДЕРЖКИ] Yellow Submarine vs Monaspa  | CIS BATTLE 5 | @Neret17",
+      "viewerCount": 112,
       "language": "ru",
-      "startedAt": "2026-12-19T10:44:10Z",
+      "startedAt": "2026-12-19T15:06:40Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_neret17-{width}x{height}.jpg"
     },
     {
-      "userLogin": "jester_andrew",
-      "userName": "Jester_Andrew",
-      "title": "7Hope eSports - Monaspa | CIS BATTLE 5 | Cast @Jester_Andrew",
-      "viewerCount": 117,
+      "userLogin": "khasik09",
+      "userName": "KhaSIk09",
+      "title": "Dota1x6. I Ой блин разор такой классный I Альтерантивный текст - ой блин разор такая имба  I ОТКЛАДВЫАЕТСЯ.  I LARPER. MOGGER. PLAYER. I !tg",
+      "viewerCount": 108,
       "language": "ru",
-      "startedAt": "2026-12-19T10:32:47Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jester_andrew-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "neksushaaaa",
-      "userName": "neksushaaaa",
-      "title": "тренируся, боюся заруинить роузтрешу",
-      "viewerCount": 116,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:09:40Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_neksushaaaa-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "alrumtv",
-      "userName": "ALRuMtv",
-      "title": "7Hope eSports - Monaspa | CIS Battle 5 | BO3 | !tg !тг |",
-      "viewerCount": 116,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:30:18Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alrumtv-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "pro_cast2",
-      "userName": "pro_cast2",
-      "title": "[1440p]Team Resilience vs Resp Gaming 1-0 bo3 ESL Challenger China Season 4",
-      "viewerCount": 105,
-      "language": "ru",
-      "startedAt": "2026-12-19T02:45:19Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pro_cast2-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:25:40Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_khasik09-{width}x{height}.jpg"
     },
     {
       "userLogin": "sdlex12",
       "userName": "sdleX12",
-      "title": "7Hope eSports - Monaspa | Cis Battle 5",
-      "viewerCount": 104,
+      "title": "Zero Tenacity - Ggsel | Cis Battle 5",
+      "viewerCount": 107,
       "language": "ru",
       "startedAt": "2026-12-19T11:10:36Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sdlex12-{width}x{height}.jpg"
     },
     {
-      "userLogin": "krat0ntv",
-      "userName": "krat0ntv",
-      "title": "7Hope eSports vs Team Monaspa | CIS Battle 5 | by @krat0ntv",
-      "viewerCount": 102,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:59:30Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krat0ntv-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "qhaizoru",
-      "userName": "qhaizoru",
-      "title": "7k carry | antimage | tryhard",
-      "viewerCount": 101,
-      "language": "ru",
-      "startedAt": "2026-12-19T13:06:29Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_qhaizoru-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "hovitey",
-      "userName": "HoviteY",
-      "title": "Dota",
-      "viewerCount": 101,
-      "language": "de",
-      "startedAt": "2026-12-19T12:44:54Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hovitey-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "baxadoto",
-      "userName": "baxadoto",
-      "title": "ПРОВЕРЯЮ АЗИАТСКИЙ МАТЧМЕЙКИНГ на ТИТАНАХ 🔥| !tg !pinnacle",
-      "viewerCount": 100,
-      "language": "ru",
-      "startedAt": "2026-12-19T13:15:43Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_baxadoto-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "esl_dota2",
-      "userName": "ESL_DOTA2",
-      "title": "HIGHLIGHTS: INNER CIRCLE X INSANITY vs FROGLINGS - DreamLeague S30",
-      "viewerCount": 97,
-      "language": "en",
-      "startedAt": "2026-12-17T23:51:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "sorrydidntfeel",
-      "userName": "SorryDidntFeel",
-      "title": "Забираем рошу! Музыка за баллы канала!",
-      "viewerCount": 95,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:38:49Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sorrydidntfeel-{width}x{height}.jpg"
+      "userLogin": "olagheparande",
+      "userName": "olagheparande",
+      "title": "The Midway Of Madness LVL 10&5 (Baby Roshan 14/31) !yt !telegram",
+      "viewerCount": 107,
+      "language": "other",
+      "startedAt": "2026-12-19T14:39:24Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_olagheparande-{width}x{height}.jpg"
     },
     {
       "userLogin": "2b_swiss",
       "userName": "2b_swiss",
       "title": "chill games and stuffge",
-      "viewerCount": 84,
+      "viewerCount": 103,
       "language": "en",
       "startedAt": "2026-12-19T12:11:09Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_2b_swiss-{width}x{height}.jpg"
     },
     {
-      "userLogin": "shedoy",
-      "userName": "Shedoy",
-      "title": "ЧЕЛЛЕНДЖ БЕЙБИ РОШАН ЛЮБОЙ ЦЕНОЙ, как сделать полный перевод кастомки - гайд в тг | !тг",
-      "viewerCount": 70,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:12:15Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shedoy-{width}x{height}.jpg"
+      "userLogin": "maddogsleague",
+      "userName": "maddogsleague",
+      "title": "🔴 Dota2: Mad Dogs League | Project Achilles vs  Prime Legion (0:0)",
+      "viewerCount": 101,
+      "language": "en",
+      "startedAt": "2026-12-19T17:06:45Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maddogsleague-{width}x{height}.jpg"
     },
     {
-      "userLogin": "alkashda",
-      "userName": "alkashda",
-      "title": "БЕЗУДЕРЖНОЕ ВЕСЕЛЬЕ, КАКОЙ СЮЖЕТ, КАКОЙ НАКАЛ!!",
-      "viewerCount": 69,
+      "userLogin": "wudjer",
+      "userName": "Wudjer",
+      "title": "От нуля до Титана на имбе | !тг !донат  | !тг !донат",
+      "viewerCount": 101,
       "language": "ru",
-      "startedAt": "2026-12-19T12:04:50Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alkashda-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:25:50Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wudjer-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "esl_dota2",
+      "userName": "ESL_DOTA2",
+      "title": "HIGHLIGHTS: OG ESPORTS vs 1WIN TEAM - DreamLeague S30",
+      "viewerCount": 101,
+      "language": "en",
+      "startedAt": "2026-12-17T23:51:42Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "jester_andrew",
+      "userName": "Jester_Andrew",
+      "title": "Zero Tenacity - GGSL | CIS BATTLE 5 | Cast @Jester_Andrew",
+      "viewerCount": 100,
+      "language": "ru",
+      "startedAt": "2026-12-19T10:32:47Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jester_andrew-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dix2289",
+      "userName": "dix2289",
+      "title": "Нищий дед",
+      "viewerCount": 99,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:09:59Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dix2289-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dabex",
+      "userName": "DABEX",
+      "title": "АМБАССАДОР 🔻КРАСНЫХ 🔻ТРЕУГОЛЬНИКОВ🔻 И БЕССОННИЦЫ 🫩  !Клан !TG !Donate !WL",
+      "viewerCount": 91,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:19:26Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dabex-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "siractionslacks",
+      "userName": "SirActionSlacks",
+      "title": "1 HERO TO BABY ROSHAN",
+      "viewerCount": 87,
+      "language": "en",
+      "startedAt": "2026-12-19T17:41:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_siractionslacks-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "cuseek",
+      "userName": "cuseek",
+      "title": "Пати дота - выиграть невозможно, пу пу пу",
+      "viewerCount": 84,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:48:54Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cuseek-{width}x{height}.jpg"
     },
     {
       "userLogin": "zuyzyan",
       "userName": "zuyzyan",
       "title": "Гулёныш 9k mmr !Воппер !coach",
-      "viewerCount": 65,
+      "viewerCount": 84,
       "language": "ru",
       "startedAt": "2026-12-19T09:36:55Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuyzyan-{width}x{height}.jpg"
     },
     {
-      "userLogin": "lilmiracle",
-      "userName": "lilmiracle",
-      "title": "🌸 награю нового героя🌸 В дотера немає мети, є лише шлях  🌸!myplay !tg !inst",
-      "viewerCount": 65,
-      "language": "uk",
-      "startedAt": "2026-12-19T09:33:38Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilmiracle-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "feebasss",
-      "userName": "Feebasss",
-      "title": "ВЕРИТИ | ЛАРП | МОГГЕД | ГАЗЯВА | ГРЯЗНУЛЬКИ",
-      "viewerCount": 64,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:19:05Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebasss-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "professor__tv",
-      "userName": "ProFessoR__TV",
-      "title": "UA/EN Залітай і грай з нами! Та клич свого стрімака! https://playraidcast.com/",
-      "viewerCount": 62,
-      "language": "uk",
-      "startedAt": "2026-12-19T08:23:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_professor__tv-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "leavemealonegg",
-      "userName": "leavemealonegg",
-      "title": "PvE ИВЕНТ! РАЗВАЛ КОРОЛЯ КУКОЛ! ПАБЕДА-ЛЕХКО!",
-      "viewerCount": 62,
-      "language": "ru",
-      "startedAt": "2026-12-19T12:34:08Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_leavemealonegg-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "lumea__",
-      "userName": "lumea__",
-      "title": "Hign skill 6500 ---> 7000",
-      "viewerCount": 61,
-      "language": "ru",
-      "startedAt": "2026-12-19T08:38:04Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lumea__-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "kuroseome",
-      "userName": "kuroseome",
-      "title": "начинающий стример. депрессия цвета радуги",
-      "viewerCount": 61,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:46:46Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuroseome-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "waveformn",
-      "userName": "waveformn",
-      "title": "BUDKA [0:0] vs. LIZOK | bo3 🏆 Streamers League #4 ⚔️ ЗАДЕРЖКА 90с. ⏲️ /w @iltw1 @Stray228 @dkfogas1 @vovapain",
-      "viewerCount": 61,
-      "language": "en",
-      "startedAt": "2026-12-19T12:08:03Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_waveformn-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "misakisempaii",
-      "userName": "misakisempaii",
-      "title": "ПАТИ-ДЕНЬ 💕 НАРЯЖАЙ ЕЛОЧКУ 👉🏼 !елочка 🎄!СЕРИАЛ В 18 МСК ❤️ !пати !елочка !сериал !тг !донат 💕",
-      "viewerCount": 60,
-      "language": "ru",
-      "startedAt": "2026-12-19T09:30:58Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_misakisempaii-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "balagan_74",
-      "userName": "balagan_74",
-      "title": "пробиваем 4к птс",
-      "viewerCount": 58,
-      "language": "ru",
-      "startedAt": "2026-12-19T13:20:55Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_balagan_74-{width}x{height}.jpg"
-    },
-    {
       "userLogin": "salamat1doto",
       "userName": "salamat1doto",
       "title": "1win streamers league 90 sec delay team_lizok_ssk !tg 5000 FOLLOWER = LIVE PIANO STREAM.",
-      "viewerCount": 54,
+      "viewerCount": 81,
       "language": "ru",
       "startedAt": "2026-12-19T12:08:51Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_salamat1doto-{width}x{height}.jpg"
     },
     {
-      "userLogin": "ikzakai",
-      "userName": "ikzakai",
-      "title": "8900 господ",
-      "viewerCount": 51,
+      "userLogin": "badnoboy",
+      "userName": "badnoboy",
+      "title": "боже какие у нее ноги",
+      "viewerCount": 80,
       "language": "ru",
-      "startedAt": "2026-12-19T08:37:31Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ikzakai-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T17:03:29Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_badnoboy-{width}x{height}.jpg"
     },
     {
-      "userLogin": "lebowskidota",
-      "userName": "lebowskidota",
-      "title": "🌑BOOST🌑99.99% WR🌑RU/KZ/EU/UA/RB🌑LEBOWSKI🌑 IQ--> 666+ 🌑 ex top 400 eu | 🌑 ! судимости !буст !пк !тгк !донат !плейлист !настройки 🌑|",
-      "viewerCount": 51,
+      "userLogin": "eskobartv",
+      "userName": "EskobarTv",
+      "title": "Тинкер говно патча, абуз в прямом эфире !bet !турнир",
+      "viewerCount": 76,
       "language": "ru",
-      "startedAt": "2026-12-19T09:52:17Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lebowskidota-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:35:42Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eskobartv-{width}x{height}.jpg"
     },
     {
-      "userLogin": "ev1lbstrd",
-      "userName": "ev1lbstrd",
-      "title": "7200 carry  !розыгрыш !tg !сборка !pc",
+      "userLogin": "syringe9",
+      "userName": "syringe9",
+      "title": "7к мид !tg !ds !аук !donate",
+      "viewerCount": 70,
+      "language": "en",
+      "startedAt": "2026-12-19T15:09:58Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_syringe9-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "pastil_dota",
+      "userName": "Pastil_dota",
+      "title": "Pastil |best midlaner Alive|+18",
+      "viewerCount": 70,
+      "language": "en",
+      "startedAt": "2026-12-19T14:11:46Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pastil_dota-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "prettysunraze",
+      "userName": "prettysunraze",
+      "title": "ratten run",
+      "viewerCount": 68,
+      "language": "ru",
+      "startedAt": "2026-12-19T14:24:05Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_prettysunraze-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "gplaymihaela",
+      "userName": "GPlayMihaela",
+      "title": "[EN] ✨ Divine 4 Pos 3 | Song Requests open !sr✨",
+      "viewerCount": 68,
+      "language": "en",
+      "startedAt": "2026-12-19T15:49:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gplaymihaela-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "lakich_gg",
+      "userName": "Lakich_GG",
+      "title": "ТУРНИР MIDBLITZ S1 2x2 призовой 5000",
+      "viewerCount": 66,
+      "language": "ru",
+      "startedAt": "2026-12-19T13:50:23Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lakich_gg-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "jex_ua",
+      "userName": "jex_ua",
+      "title": "Тут грають на всіх ролях 7045 ммр 12днів до ...",
+      "viewerCount": 66,
+      "language": "uk",
+      "startedAt": "2026-12-19T17:05:25Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jex_ua-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "kesikton",
+      "userName": "KesikTon",
+      "title": "100% ВИНРЕЙТ НА ПУДЖЕ | Апаю MMR до талого 🚀 !TG",
+      "viewerCount": 64,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:05:27Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kesikton-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "pensioneerdotoo",
+      "userName": "pensioneerdotoo",
+      "title": "HLOR GRAND CUP MAVAS TEAM ПОГНАЛИ ПАЦЫКИ ПЕНСИОНЕР ПРАЙМ",
+      "viewerCount": 62,
+      "language": "ru",
+      "startedAt": "2026-12-19T15:37:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pensioneerdotoo-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "alkashda",
+      "userName": "alkashda",
+      "title": "БЕЗУДЕРЖНОЕ ВЕСЕЛЬЕ, КАКОЙ СЮЖЕТ, КАКОЙ НАКАЛ!!",
+      "viewerCount": 62,
+      "language": "ru",
+      "startedAt": "2026-12-19T12:04:50Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alkashda-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "cl3w3r",
+      "userName": "CL3W3R",
+      "title": "Играем в Доту 2. Калибровка. от 0 до топ-1000",
+      "viewerCount": 56,
+      "language": "ru",
+      "startedAt": "2026-12-19T17:10:38Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cl3w3r-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "leavemealonegg",
+      "userName": "leavemealonegg",
+      "title": "PvE ИВЕНТ! РАЗВАЛ КОРОЛЯ КУКОЛ! ПАБЕДА-ЛЕХКО!",
+      "viewerCount": 55,
+      "language": "ru",
+      "startedAt": "2026-12-19T12:34:08Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_leavemealonegg-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "kinkkadota",
+      "userName": "kinkkadota",
+      "title": "🔥solo queue road to 8k mmr (dia 6)🔥  !coach1 !pt !analise !sorteio",
+      "viewerCount": 52,
+      "language": "pt",
+      "startedAt": "2026-12-19T13:44:46Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kinkkadota-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "rinat_lin",
+      "userName": "rinat_lin",
+      "title": "СТРИМ С ТУРНИРОМ 1х1 НА РАНДОМНЫХ ГЕРОЯХ !команды",
+      "viewerCount": 52,
+      "language": "ru",
+      "startedAt": "2026-12-19T17:31:01Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinat_lin-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "tyokado",
+      "userName": "tyokado",
+      "title": "Агент Гейба на смене: слежу за вашими 50% | Стрим Dota 2",
+      "viewerCount": 50,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:01:59Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyokado-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "happy55y",
+      "userName": "happy55y",
+      "title": "как победить в Ratten run...??",
       "viewerCount": 49,
       "language": "ru",
-      "startedAt": "2026-12-19T10:14:43Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ev1lbstrd-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:18:49Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_happy55y-{width}x{height}.jpg"
     },
     {
-      "userLogin": "pashavvp",
-      "userName": "pashavvp",
-      "title": "Новая lineage 2 lite 17 февраля! 👇👇👇ЛУЧШАЯ ИГРА🔔КОДЫ ДЛЯ ЗРИТЕЛЕЙ🎁РЕАКЦИИ📈ЗДОРОВАЯ АТМОСФЕРА🚭 RU OFFICIAL SERVER💥 !tg !ref",
+      "userLogin": "kolryx",
+      "userName": "kolryx",
+      "title": "Балаган безумия! 31 прохождение. Ноль сна. В поисках Baby Roshan. Это не гайд, это страдание! 7.42a!",
+      "viewerCount": 49,
+      "language": "ru",
+      "startedAt": "2026-12-19T17:06:27Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kolryx-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "winshani",
+      "userName": "winshani",
+      "title": "САМАЯ ДОБРАЯ И СПОКОЙНАЯ DOTA2",
+      "viewerCount": 49,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:14:21Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_winshani-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "doctorbum",
+      "userName": "doctorbum",
+      "title": "9к pos 4 abuse new imb patcha",
+      "viewerCount": 49,
+      "language": "ru",
+      "startedAt": "2026-12-19T13:47:54Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doctorbum-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "mrmidi",
+      "userName": "MrMidi",
+      "title": "ЛЕТИМ ДО 50 БЕЗУМИЯ!!!!!БАЛАГАНИМ БЕЗУМИЕ!!!(DOTA 2 ТЕМНЫЙ КАРНАВАЛ",
       "viewerCount": 48,
       "language": "ru",
-      "startedAt": "2026-12-19T12:42:40Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pashavvp-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:17:27Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mrmidi-{width}x{height}.jpg"
     },
     {
-      "userLogin": "pravsha21",
-      "userName": "pravsha21",
-      "title": "🏆Челлендж с 2к до 7к птс ЗА 50 ДНЕЙ🏆Day 25",
+      "userLogin": "warlok_oksana",
+      "userName": "WARLOK_OKSANA",
+      "title": "⚔️ RANKED: 6659 MMR 🏆pos 3 gameplay🩲 !tg 💬",
       "viewerCount": 48,
       "language": "ru",
-      "startedAt": "2026-12-19T11:12:37Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pravsha21-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:35:56Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_warlok_oksana-{width}x{height}.jpg"
     },
     {
-      "userLogin": "tricksterdota1",
-      "userName": "tricksterdota1",
-      "title": "Top 1 Phantom Lancer | Буст 5000 ммр / Пати - 150₽ (победа) | Разбор реплея - 500₽ !tg",
-      "viewerCount": 45,
-      "language": "ru",
-      "startedAt": "2026-12-19T09:23:46Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tricksterdota1-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "drag0nveil",
-      "userName": "drag0nveil",
-      "title": "ФАРМИМ БЕЙБИ РОШАНА В ПВЕ/БУДНИ УЗНИКА 4К",
-      "viewerCount": 43,
-      "language": "ru",
-      "startedAt": "2026-12-19T11:44:07Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_drag0nveil-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "pblcb_tom",
-      "userName": "PblCb_TOM",
-      "title": "🎁Забираем на этом акке (6 из 31)🎁На Мейне Рошан☑️",
-      "viewerCount": 42,
-      "language": "ru",
-      "startedAt": "2026-12-19T10:30:40Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pblcb_tom-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "makiasher",
-      "userName": "makiasher",
-      "title": "Вчусь грати в Dota 2",
-      "viewerCount": 41,
+      "userLogin": "aelnis",
+      "userName": "aelnis",
+      "title": "[UA\\EN] EPL Masters IV | PuckChamp | 0 : 1 | team spirit academy | Bo3 !збір !сітка !корольгри",
+      "viewerCount": 47,
       "language": "uk",
-      "startedAt": "2026-12-19T13:14:05Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makiasher-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T16:07:39Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aelnis-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "firstready",
+      "userName": "FirstReady",
+      "title": "2600 ммр",
+      "viewerCount": 45,
+      "language": "other",
+      "startedAt": "2026-12-19T13:10:04Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_firstready-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "mexa_streams",
+      "userName": "mexa_streams",
+      "title": "пАпАуСя?! xD💪😱!тг!клип💪😱меня боится гававач💪💪😱9k mmr main😱",
+      "viewerCount": 44,
+      "language": "ru",
+      "startedAt": "2026-12-19T14:27:54Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mexa_streams-{width}x{height}.jpg"
     },
     {
       "userLogin": "murmuwer",
       "userName": "murmuwer",
       "title": "грязнулька и вонючка",
-      "viewerCount": 41,
+      "viewerCount": 44,
       "language": "ru",
       "startedAt": "2026-12-19T12:58:10Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_murmuwer-{width}x{height}.jpg"
     },
     {
-      "userLogin": "misk_bell",
-      "userName": "Misk_bell",
-      "title": "tirando os jovens da teta da maldade e colocando no seio da família! Imortal rankeds!",
+      "userLogin": "ladyalexis90",
+      "userName": "LadyAlexis90",
+      "title": "| ITA/ENG | @ladyalexis90 😈 Non arrabbiatevi, lo faccio io. !addsong !donation !sub !lurk!social !santina !tg",
+      "viewerCount": 44,
+      "language": "it",
+      "startedAt": "2026-12-19T16:01:59Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ladyalexis90-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "dota2_maincast",
+      "userName": "dota2_maincast",
+      "title": "[UA] RERUN: DreamLeague Season 30 : HIGHLIGHTS",
+      "viewerCount": 43,
+      "language": "uk",
+      "startedAt": "2026-12-17T23:07:42Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_maincast-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "gena_wraithking",
+      "userName": "gena_wraithking",
+      "title": "ИГРАЕМ С ПОДПИСЧИКАМИ В КРАСНОДАРЕ!!! Без вебки(",
+      "viewerCount": 42,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:32:22Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gena_wraithking-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "godwithashotgun",
+      "userName": "GodWithAShotgun",
+      "title": "Immune to Bex because I'm already crazy | Ability Draft ☕ 🐈 🎵",
+      "viewerCount": 42,
+      "language": "en",
+      "startedAt": "2026-12-19T17:06:23Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_godwithashotgun-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "ar7em1uss",
+      "userName": "ar7em1uss",
+      "title": "gamzaem",
+      "viewerCount": 42,
+      "language": "ru",
+      "startedAt": "2026-12-19T16:24:12Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ar7em1uss-{width}x{height}.jpg"
+    },
+    {
+      "userLogin": "bountytanya",
+      "userName": "BountyTanya",
+      "title": "саппорт 5к mmr",
       "viewerCount": 41,
-      "language": "pt",
-      "startedAt": "2026-12-19T08:28:29Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_misk_bell-{width}x{height}.jpg"
+      "language": "ru",
+      "startedAt": "2026-12-19T14:15:16Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bountytanya-{width}x{height}.jpg"
     },
     {
-      "userLogin": "foo_lishh",
-      "userName": "Foo_Lishh",
-      "title": "[ARCHON 5 ] Holiday Special: Cosmic Roshy",
+      "userLogin": "platonovfriends",
+      "userName": "platonovfriends",
+      "title": "🏆ТУРНИР PF CUP 🏆 ГРУППОВОЙ ЭТАП   !tg  !donat  !inst",
       "viewerCount": 39,
-      "language": "en",
-      "startedAt": "2026-12-19T09:52:16Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foo_lishh-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "sivakuni",
-      "userName": "sivakuni",
-      "title": "возвращение царя",
-      "viewerCount": 37,
       "language": "ru",
-      "startedAt": "2026-12-19T13:16:42Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sivakuni-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:03:35Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_platonovfriends-{width}x{height}.jpg"
     },
     {
-      "userLogin": "mallet_13",
-      "userName": "mallet_13",
-      "title": "Король ASL (SuppDiffа🔥🆘)",
-      "viewerCount": 37,
+      "userLogin": "belochka_ggwp",
+      "userName": "belochka_GGWP",
+      "title": "белочка в пути🥜🐿️хрум хрум хрум",
+      "viewerCount": 39,
       "language": "ru",
-      "startedAt": "2026-12-18T14:25:04Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mallet_13-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "keepsmilingbg",
-      "userName": "KeepSmilingBG",
-      "title": "[BG/ENG/RUS] Благотворителен стрийм - Ден 2",
-      "viewerCount": 36,
-      "language": "bg",
-      "startedAt": "2026-12-19T07:25:12Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_keepsmilingbg-{width}x{height}.jpg"
-    },
-    {
-      "userLogin": "wwoonniiee",
-      "userName": "wwoonniiee",
-      "title": "i am mad",
-      "viewerCount": 34,
-      "language": "en",
-      "startedAt": "2026-12-19T12:00:31Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wwoonniiee-{width}x{height}.jpg"
+      "startedAt": "2026-12-19T15:16:38Z",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_belochka_ggwp-{width}x{height}.jpg"
     }
   ]
 }
